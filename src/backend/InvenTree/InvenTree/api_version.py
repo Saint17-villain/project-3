@@ -1,12 +1,15 @@
 """InvenTree API version information."""
 
 # InvenTree API version
-INVENTREE_API_VERSION = 322
+INVENTREE_API_VERSION = 323
 
 """Increment this API version number whenever there is a significant change to the API that any clients need to know about."""
 
 
 INVENTREE_API_TEXT = """
+
+v323 - 2024-03-09 : https://github.com/inventree/InvenTree/pull/9244
+    - Adds the optino for superusers to list all user tokens
 
 v322 - 2025-03-16 : https://github.com/inventree/InvenTree/pull/8933
     - Add min_date and max_date query filters for orders, for use in calendar views
