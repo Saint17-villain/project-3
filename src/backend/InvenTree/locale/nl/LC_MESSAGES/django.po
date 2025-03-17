@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inventree\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-15 13:54+0000\n"
-"PO-Revision-Date: 2025-03-15 13:56\n"
+"POT-Creation-Date: 2025-03-17 12:28+0000\n"
+"PO-Revision-Date: 2025-03-17 12:31\n"
 "Last-Translator: \n"
 "Language-Team: Dutch\n"
 "Language: nl_NL\n"
@@ -25,19 +25,31 @@ msgstr "Schakel tweestapsverificatie in voordat je iets anders kunt doen."
 msgid "API endpoint not found"
 msgstr "API eindpunt niet gevonden"
 
-#: InvenTree/api.py:462
+#: InvenTree/api.py:402
+msgid "List of items or filters must be provided for bulk operation"
+msgstr "Lijst met items of filters moet worden opgegeven voor bulk bewerking"
+
+#: InvenTree/api.py:409
+msgid "Items must be provided as a list"
+msgstr "Items moeten worden opgegeven als een lijst"
+
+#: InvenTree/api.py:417
 msgid "Invalid items list provided"
 msgstr "Ongeldige items lijst verstrekt"
 
-#: InvenTree/api.py:471
+#: InvenTree/api.py:423
+msgid "Filters must be provided as a dict"
+msgstr "Filters moeten als woordenboek worden opgegeven"
+
+#: InvenTree/api.py:430
 msgid "Invalid filters provided"
 msgstr "Ongeldige filters opgegeven"
 
-#: InvenTree/api.py:476
-msgid "No items found to delete"
-msgstr "Geen items gevonden om te verwijderen"
+#: InvenTree/api.py:435
+msgid "No items match the provided criteria"
+msgstr "Geen items die overeenkomen met de opgegeven criteria"
 
-#: InvenTree/api.py:609
+#: InvenTree/api.py:680
 msgid "User does not have permission to view this model"
 msgstr "Gebruiker heeft geen rechten om dit model te bekijken"
 
@@ -76,7 +88,7 @@ msgid "Could not convert {original} to {unit}"
 msgstr "{original} kon niet worden omgezet naar {unit}"
 
 #: InvenTree/conversion.py:208 InvenTree/conversion.py:222
-#: InvenTree/helpers.py:496 order/models.py:650 order/models.py:916
+#: InvenTree/helpers.py:496 order/models.py:605 order/models.py:871
 msgid "Invalid quantity provided"
 msgstr "Ongeldige hoeveelheid ingevoerd"
 
@@ -93,7 +105,7 @@ msgid "Invalid decimal value"
 msgstr "Ongeldige decimale waarde"
 
 #: InvenTree/fields.py:208 InvenTree/models.py:887 build/serializers.py:522
-#: build/serializers.py:597 company/models.py:834 order/models.py:1541
+#: build/serializers.py:597 company/models.py:834 order/models.py:1452
 #: part/models.py:3309
 #: report/templates/report/inventree_build_order_report.html:172
 #: stock/models.py:2629 stock/models.py:2753 stock/serializers.py:747
@@ -395,15 +407,15 @@ msgstr "Ongeldige keuze"
 #: common/models.py:1990 common/models.py:2115 common/serializers.py:485
 #: company/models.py:593 generic/states/serializers.py:20 machine/models.py:24
 #: part/models.py:998 part/models.py:3780 plugin/models.py:52
-#: report/models.py:172 stock/models.py:83
+#: report/models.py:145 stock/models.py:83
 msgid "Name"
 msgstr "Naam"
 
-#: InvenTree/models.py:740 build/models.py:257 common/models.py:108
+#: InvenTree/models.py:740 build/models.py:218 common/models.py:108
 #: common/models.py:2122 common/models.py:2235 company/models.py:521
-#: company/models.py:825 order/models.py:343 order/models.py:1577
-#: part/models.py:1021 part/models.py:3795 report/models.py:178
-#: report/models.py:753 report/models.py:779
+#: company/models.py:825 order/models.py:342 order/models.py:1488
+#: part/models.py:1021 part/models.py:3795 report/models.py:151
+#: report/models.py:724 report/models.py:750
 #: report/templates/report/inventree_build_order_report.html:117
 #: stock/models.py:89
 msgid "Description"
@@ -510,28 +522,28 @@ msgstr "Overschot mag niet groter zijn dan 100%"
 msgid "Invalid value for overage"
 msgstr "Ongeldige waarde voor overschot"
 
-#: build/api.py:37 order/api.py:101 order/api.py:222 order/serializers.py:126
+#: build/api.py:37 order/api.py:101 order/api.py:260 order/serializers.py:126
 msgid "Order Status"
 msgstr "Status van bestelling"
 
-#: build/api.py:63 build/models.py:269
+#: build/api.py:63 build/models.py:230
 msgid "Parent Build"
 msgstr "Bovenliggende Productie"
 
-#: build/api.py:67 build/api.py:733 order/api.py:484 order/api.py:701
-#: order/api.py:1089 order/api.py:1316 stock/api.py:519
+#: build/api.py:67 build/api.py:763 order/api.py:505 order/api.py:722
+#: order/api.py:1095 order/api.py:1322 stock/api.py:521
 msgid "Include Variants"
 msgstr "Inclusief varianten"
 
-#: build/api.py:83 build/api.py:435 build/api.py:747 build/models.py:275
+#: build/api.py:83 build/api.py:465 build/api.py:777 build/models.py:236
 #: build/serializers.py:1254 build/serializers.py:1376
 #: build/serializers.py:1427 company/models.py:1044 company/serializers.py:432
-#: order/api.py:250 order/api.py:863 order/api.py:1102 order/models.py:1666
-#: order/models.py:1825 order/models.py:1826 part/api.py:1450 part/api.py:1518
-#: part/api.py:1825 part/models.py:417 part/models.py:3138 part/models.py:3282
+#: order/api.py:288 order/api.py:869 order/api.py:1108 order/models.py:1577
+#: order/models.py:1736 order/models.py:1737 part/api.py:1443 part/api.py:1511
+#: part/api.py:1818 part/models.py:417 part/models.py:3138 part/models.py:3282
 #: part/models.py:3430 part/models.py:3451 part/models.py:3473
 #: part/models.py:3609 part/models.py:3970 part/models.py:4242
-#: part/models.py:4608 part/serializers.py:1276 part/serializers.py:1920
+#: part/models.py:4608 part/serializers.py:1225 part/serializers.py:1869
 #: report/templates/report/inventree_bill_of_materials_report.html:110
 #: report/templates/report/inventree_bill_of_materials_report.html:137
 #: report/templates/report/inventree_build_order_report.html:109
@@ -540,7 +552,7 @@ msgstr "Inclusief varianten"
 #: report/templates/report/inventree_sales_order_report.html:27
 #: report/templates/report/inventree_sales_order_shipment_report.html:28
 #: report/templates/report/inventree_stock_location_report.html:102
-#: stock/api.py:532 stock/serializers.py:114 stock/serializers.py:162
+#: stock/api.py:534 stock/serializers.py:114 stock/serializers.py:162
 #: stock/serializers.py:472 stock/serializers.py:634 stock/serializers.py:939
 #: templates/email/build_order_completed.html:17
 #: templates/email/build_order_required_stock.html:17
@@ -549,9 +561,8 @@ msgstr "Inclusief varianten"
 msgid "Part"
 msgstr "Onderdeel"
 
-#: build/api.py:103 part/api.py:1532 part/models.py:1039 part/models.py:3501
-#: part/models.py:4079 part/serializers.py:496 part/serializers.py:1286
-#: stock/api.py:815
+#: build/api.py:103 part/api.py:1525 part/models.py:1039 part/models.py:3501
+#: part/models.py:4079 part/serializers.py:1235 stock/api.py:817
 msgid "Category"
 msgstr "Categorie"
 
@@ -612,90 +623,102 @@ msgstr "Voltooid voor"
 msgid "Completed after"
 msgstr "Voltooid na"
 
-#: build/api.py:374
+#: build/api.py:245 order/api.py:216
+msgid "Min Date"
+msgstr "Min. datum"
+
+#: build/api.py:268 order/api.py:235
+msgid "Max Date"
+msgstr "Max. datum"
+
+#: build/api.py:293 part/api.py:212
+msgid "Exclude Tree"
+msgstr "Boomstructuur uitsluiten"
+
+#: build/api.py:404
 msgid "Build must be cancelled before it can be deleted"
 msgstr "Productie moet geannuleerd worden voordat het kan worden verwijderd"
 
-#: build/api.py:418 build/serializers.py:1392 part/models.py:4276
+#: build/api.py:448 build/serializers.py:1392 part/models.py:4276
 msgid "Consumable"
 msgstr "Verbruiksartikelen"
 
-#: build/api.py:421 build/serializers.py:1395 part/models.py:4270
+#: build/api.py:451 build/serializers.py:1395 part/models.py:4270
 msgid "Optional"
 msgstr "Optioneel"
 
-#: build/api.py:424 common/setting/system.py:429 part/models.py:1170
-#: part/serializers.py:1667 part/serializers.py:1676 stock/api.py:585
+#: build/api.py:454 common/setting/system.py:429 part/models.py:1170
+#: part/serializers.py:1616 part/serializers.py:1625 stock/api.py:587
 msgid "Assembly"
 msgstr "Samenstelling"
 
-#: build/api.py:427
+#: build/api.py:457
 msgid "Tracked"
 msgstr "Gevolgd"
 
-#: build/api.py:430 build/serializers.py:1398 part/models.py:1188
+#: build/api.py:460 build/serializers.py:1398 part/models.py:1188
 msgid "Testable"
 msgstr "Testbaar"
 
-#: build/api.py:440 order/api.py:908
+#: build/api.py:470 order/api.py:914
 msgid "Order Outstanding"
 msgstr "Openstaande order"
 
-#: build/api.py:450 order/api.py:867
+#: build/api.py:480 order/api.py:873
 msgid "Allocated"
 msgstr "Toegewezen"
 
-#: build/api.py:460 company/models.py:889 company/serializers.py:427
+#: build/api.py:490 company/models.py:889 company/serializers.py:427
 #: templates/email/build_order_required_stock.html:19
 #: templates/email/low_stock_notification.html:17
 msgid "Available"
 msgstr "Beschikbaar"
 
-#: build/api.py:770 build/models.py:93
+#: build/api.py:800 build/models.py:92
 #: report/templates/report/inventree_build_order_report.html:105
 #: stock/serializers.py:87 templates/email/build_order_completed.html:16
 #: templates/email/overdue_build_order.html:15
 msgid "Build Order"
 msgstr "Productieorder"
 
-#: build/models.py:94 users/models.py:205
+#: build/models.py:93 users/models.py:205
 msgid "Build Orders"
 msgstr "Productieorders"
 
-#: build/models.py:139
+#: build/models.py:138
 msgid "Assembly BOM has not been validated"
 msgstr "Assemblage stuklijst is niet gevalideerd"
 
-#: build/models.py:146
+#: build/models.py:145
 msgid "Build order cannot be created for an inactive part"
 msgstr "Bouw bestelling kan niet worden aangemaakt voor een inactief onderdeel"
 
-#: build/models.py:153
+#: build/models.py:152
 msgid "Build order cannot be created for an unlocked part"
 msgstr "Maken opdracht kan niet worden gemaakt voor een ontgrendeld onderdeel"
 
-#: build/models.py:165
+#: build/models.py:164
 msgid "Invalid choice for parent build"
 msgstr "Ongeldige keuze voor bovenliggende productie"
 
-#: build/models.py:174 order/models.py:277
+#: build/models.py:173 order/models.py:276
 msgid "Responsible user or group must be specified"
 msgstr "Verantwoorde gebruiker of groep moet worden opgegeven"
 
-#: build/models.py:179
+#: build/models.py:178
 msgid "Build order part cannot be changed"
 msgstr "Bouworder onderdeel kan niet worden gewijzigd"
 
-#: build/models.py:184 order/models.py:290
+#: build/models.py:183 order/models.py:289
 msgid "Target date must be after start date"
 msgstr "Doeldatum moet na startdatum zijn"
 
-#: build/models.py:250
+#: build/models.py:211
 msgid "Build Order Reference"
 msgstr "Productieorderreferentie"
 
-#: build/models.py:251 build/serializers.py:1389 order/models.py:537
-#: order/models.py:1109 order/models.py:1534 order/models.py:2330
+#: build/models.py:212 build/serializers.py:1389 order/models.py:499
+#: order/models.py:1020 order/models.py:1445 order/models.py:2241
 #: part/models.py:4291
 #: report/templates/report/inventree_bill_of_materials_report.html:139
 #: report/templates/report/inventree_purchase_order_report.html:28
@@ -704,205 +727,205 @@ msgstr "Productieorderreferentie"
 msgid "Reference"
 msgstr "Referentie"
 
-#: build/models.py:260
+#: build/models.py:221
 msgid "Brief description of the build (optional)"
 msgstr "Korte beschrijving van de build (optioneel)"
 
-#: build/models.py:270
+#: build/models.py:231
 msgid "BuildOrder to which this build is allocated"
 msgstr "Productieorder waar deze productie aan is toegewezen"
 
-#: build/models.py:279
+#: build/models.py:240
 msgid "Select part to build"
 msgstr "Selecteer onderdeel om te produceren"
 
-#: build/models.py:284
+#: build/models.py:245
 msgid "Sales Order Reference"
 msgstr "Verkooporder Referentie"
 
-#: build/models.py:289
+#: build/models.py:250
 msgid "SalesOrder to which this build is allocated"
 msgstr "Verkooporder waar deze productie aan is toegewezen"
 
-#: build/models.py:294 build/serializers.py:1104
+#: build/models.py:255 build/serializers.py:1104
 msgid "Source Location"
 msgstr "Bronlocatie"
 
-#: build/models.py:300
+#: build/models.py:261
 msgid "Select location to take stock from for this build (leave blank to take from any stock location)"
 msgstr "Selecteer de locatie waar de voorraad van de productie vandaan moet komen (laat leeg om vanaf elke standaard locatie te nemen)"
 
-#: build/models.py:306
+#: build/models.py:267
 msgid "Destination Location"
 msgstr "Bestemmings Locatie"
 
-#: build/models.py:311
+#: build/models.py:272
 msgid "Select location where the completed items will be stored"
 msgstr "Selecteer locatie waar de voltooide items zullen worden opgeslagen"
 
-#: build/models.py:315
+#: build/models.py:276
 msgid "Build Quantity"
 msgstr "Productiehoeveelheid"
 
-#: build/models.py:318
+#: build/models.py:279
 msgid "Number of stock items to build"
 msgstr "Aantal voorraaditems om te produceren"
 
-#: build/models.py:322
+#: build/models.py:283
 msgid "Completed items"
 msgstr "Voltooide voorraadartikelen"
 
-#: build/models.py:324
+#: build/models.py:285
 msgid "Number of stock items which have been completed"
 msgstr "Aantal voorraadartikelen die zijn voltooid"
 
-#: build/models.py:328
+#: build/models.py:289
 msgid "Build Status"
 msgstr "Productiestatus"
 
-#: build/models.py:333
+#: build/models.py:294
 msgid "Build status code"
 msgstr "Productiestatuscode"
 
-#: build/models.py:342 build/serializers.py:372 order/serializers.py:775
+#: build/models.py:303 build/serializers.py:372 order/serializers.py:775
 #: stock/models.py:945 stock/serializers.py:79 stock/serializers.py:1619
 msgid "Batch Code"
 msgstr "Batchcode"
 
-#: build/models.py:346 build/serializers.py:373
+#: build/models.py:307 build/serializers.py:373
 msgid "Batch code for this build output"
 msgstr "Batchcode voor deze productieuitvoer"
 
-#: build/models.py:350 order/models.py:380 order/serializers.py:164
+#: build/models.py:311 order/models.py:379 order/serializers.py:164
 #: part/models.py:1245
 msgid "Creation Date"
 msgstr "Aanmaakdatum"
 
-#: build/models.py:356
+#: build/models.py:317
 msgid "Build start date"
 msgstr "Bouw start datum"
 
-#: build/models.py:357
+#: build/models.py:318
 msgid "Scheduled start date for this build order"
 msgstr "Geplande startdatum voor deze bestelling"
 
-#: build/models.py:363
+#: build/models.py:324
 msgid "Target completion date"
 msgstr "Verwachte opleveringsdatum"
 
-#: build/models.py:365
+#: build/models.py:326
 msgid "Target date for build completion. Build will be overdue after this date."
 msgstr "Doeldatum voor productie voltooiing. Productie zal achterstallig zijn na deze datum."
 
-#: build/models.py:370 order/models.py:597 order/models.py:2376
+#: build/models.py:331 order/models.py:552 order/models.py:2280
 msgid "Completion Date"
 msgstr "Opleveringsdatum"
 
-#: build/models.py:378
+#: build/models.py:339
 msgid "completed by"
 msgstr "voltooid door"
 
-#: build/models.py:387
+#: build/models.py:348
 msgid "Issued by"
 msgstr "Uitgegeven door"
 
-#: build/models.py:388
+#: build/models.py:349
 msgid "User who issued this build order"
 msgstr "Gebruiker die de productieorder heeft gegeven"
 
-#: build/models.py:397 common/models.py:117 order/api.py:169
-#: order/models.py:398 part/models.py:1262
+#: build/models.py:358 common/models.py:117 order/api.py:169
+#: order/models.py:404 part/models.py:1262
 #: report/templates/report/inventree_build_order_report.html:158
 msgid "Responsible"
 msgstr "Verantwoordelijke"
 
-#: build/models.py:398
+#: build/models.py:359
 msgid "User or group responsible for this build order"
 msgstr "Gebruiker of groep verantwoordelijk voor deze bouwopdracht"
 
-#: build/models.py:403 stock/models.py:938
+#: build/models.py:364 stock/models.py:938
 msgid "External Link"
 msgstr "Externe Link"
 
-#: build/models.py:405 common/models.py:1878 part/models.py:1073
+#: build/models.py:366 common/models.py:1878 part/models.py:1073
 #: stock/models.py:940
 msgid "Link to external URL"
 msgstr "Link naar externe URL"
 
-#: build/models.py:410
+#: build/models.py:371
 msgid "Build Priority"
 msgstr "Bouw prioriteit"
 
-#: build/models.py:413
+#: build/models.py:374
 msgid "Priority of this build order"
 msgstr "Prioriteit van deze bouwopdracht"
 
-#: build/models.py:421 common/models.py:87 common/models.py:101
-#: order/api.py:155 order/models.py:352
+#: build/models.py:382 common/models.py:87 common/models.py:101
+#: order/api.py:155 order/models.py:351
 msgid "Project Code"
 msgstr "Project code"
 
-#: build/models.py:422
+#: build/models.py:383
 msgid "Project code for this build order"
 msgstr "Project code voor deze build order"
 
-#: build/models.py:690 build/models.py:810
+#: build/models.py:651 build/models.py:771
 msgid "Failed to offload task to complete build allocations"
 msgstr "Verwijderen van taak om toewijzingen te voltooien mislukt"
 
-#: build/models.py:710
+#: build/models.py:671
 #, python-brace-format
 msgid "Build order {build} has been completed"
 msgstr "Productieorder {build} is voltooid"
 
-#: build/models.py:716
+#: build/models.py:677
 msgid "A build order has been completed"
 msgstr "Een productieorder is voltooid"
 
-#: build/models.py:887 build/serializers.py:420
+#: build/models.py:848 build/serializers.py:420
 msgid "Serial numbers must be provided for trackable parts"
 msgstr "Serienummers moeten worden opgegeven voor traceerbare onderdelen"
 
-#: build/models.py:997 build/models.py:1082
+#: build/models.py:958 build/models.py:1043
 msgid "No build output specified"
 msgstr "Geen productie uitvoer opgegeven"
 
-#: build/models.py:1000
+#: build/models.py:961
 msgid "Build output is already completed"
 msgstr "Productie uitvoer is al voltooid"
 
-#: build/models.py:1003
+#: build/models.py:964
 msgid "Build output does not match Build Order"
 msgstr "Productuitvoer komt niet overeen met de Productieorder"
 
-#: build/models.py:1085 build/serializers.py:299 build/serializers.py:348
-#: build/serializers.py:972 order/models.py:647 order/serializers.py:599
-#: order/serializers.py:770 part/serializers.py:1661 stock/models.py:785
+#: build/models.py:1046 build/serializers.py:299 build/serializers.py:348
+#: build/serializers.py:972 order/models.py:602 order/serializers.py:599
+#: order/serializers.py:770 part/serializers.py:1610 stock/models.py:785
 #: stock/models.py:1651 stock/serializers.py:718
 msgid "Quantity must be greater than zero"
 msgstr "Hoeveelheid moet groter zijn dan nul"
 
-#: build/models.py:1089 build/serializers.py:303
+#: build/models.py:1050 build/serializers.py:303
 msgid "Quantity cannot be greater than the output quantity"
 msgstr "Hoeveelheid kan niet groter zijn dan aantal"
 
-#: build/models.py:1154 build/serializers.py:615
+#: build/models.py:1115 build/serializers.py:615
 #, python-brace-format
 msgid "Build output {serial} has not passed all required tests"
 msgstr "Build output {serial} heeft niet alle vereiste tests doorstaan"
 
-#: build/models.py:1515
+#: build/models.py:1476
 msgid "Build Order Line Item"
 msgstr "Bouw order regel item"
 
-#: build/models.py:1539
+#: build/models.py:1500
 msgid "Build object"
 msgstr "Bouw object"
 
-#: build/models.py:1551 build/models.py:1810 build/serializers.py:287
+#: build/models.py:1512 build/models.py:1771 build/serializers.py:287
 #: build/serializers.py:333 build/serializers.py:1410 common/models.py:1240
-#: order/models.py:1517 order/models.py:2230 order/serializers.py:1662
-#: order/serializers.py:2129 part/models.py:3296 part/models.py:4264
+#: order/models.py:1428 order/models.py:2141 order/serializers.py:1662
+#: order/serializers.py:2128 part/models.py:3296 part/models.py:4264
 #: part/serializers.py:270
 #: report/templates/report/inventree_bill_of_materials_report.html:138
 #: report/templates/report/inventree_build_order_report.html:113
@@ -918,36 +941,36 @@ msgstr "Bouw object"
 msgid "Quantity"
 msgstr "Hoeveelheid"
 
-#: build/models.py:1552
+#: build/models.py:1513
 msgid "Required quantity for build order"
 msgstr "Vereiste hoeveelheid voor bouwopdracht"
 
-#: build/models.py:1636
+#: build/models.py:1597
 msgid "Build item must specify a build output, as master part is marked as trackable"
 msgstr "Productieartikel moet een productieuitvoer specificeren, omdat het hoofdonderdeel gemarkeerd is als traceerbaar"
 
-#: build/models.py:1647
+#: build/models.py:1608
 #, python-brace-format
 msgid "Allocated quantity ({q}) must not exceed available stock quantity ({a})"
 msgstr "Toegewezen hoeveelheid ({q}) mag de beschikbare voorraad ({a}) niet overschrijden"
 
-#: build/models.py:1668 order/models.py:2179
+#: build/models.py:1629 order/models.py:2090
 msgid "Stock item is over-allocated"
 msgstr "Voorraad item is te veel toegewezen"
 
-#: build/models.py:1673 order/models.py:2182
+#: build/models.py:1634 order/models.py:2093
 msgid "Allocation quantity must be greater than zero"
 msgstr "Toewijzing hoeveelheid moet groter zijn dan nul"
 
-#: build/models.py:1679
+#: build/models.py:1640
 msgid "Quantity must be 1 for serialized stock"
 msgstr "Hoeveelheid moet 1 zijn voor geserialiseerde voorraad"
 
-#: build/models.py:1739
+#: build/models.py:1700
 msgid "Selected stock item does not match BOM line"
 msgstr "Geselecteerde voorraadartikelen komen niet overeen met de BOM-regel"
 
-#: build/models.py:1800 build/serializers.py:955 build/serializers.py:1263
+#: build/models.py:1761 build/serializers.py:955 build/serializers.py:1263
 #: order/serializers.py:1499 order/serializers.py:1520
 #: report/templates/report/inventree_sales_order_shipment_report.html:29
 #: stock/models.py:384 stock/serializers.py:96 stock/serializers.py:816
@@ -955,19 +978,19 @@ msgstr "Geselecteerde voorraadartikelen komen niet overeen met de BOM-regel"
 msgid "Stock Item"
 msgstr "Voorraadartikel"
 
-#: build/models.py:1801
+#: build/models.py:1762
 msgid "Source stock item"
 msgstr "Bron voorraadartikel"
 
-#: build/models.py:1811
+#: build/models.py:1772
 msgid "Stock quantity to allocate to build"
 msgstr "Voorraad hoeveelheid toe te wijzen aan productie"
 
-#: build/models.py:1820
+#: build/models.py:1781
 msgid "Install into"
 msgstr "Installeren in"
 
-#: build/models.py:1821
+#: build/models.py:1782
 msgid "Destination stock item"
 msgstr "Bestemming voorraadartikel"
 
@@ -1034,7 +1057,7 @@ msgstr "Voer serienummers in voor productieuitvoeren"
 
 #: build/serializers.py:385 build/serializers.py:510 build/serializers.py:580
 #: build/serializers.py:1267 build/serializers.py:1271 order/serializers.py:759
-#: order/serializers.py:910 order/serializers.py:2020 part/serializers.py:1296
+#: order/serializers.py:910 order/serializers.py:2019 part/serializers.py:1245
 #: stock/serializers.py:105 stock/serializers.py:638 stock/serializers.py:740
 #: stock/serializers.py:904 stock/serializers.py:1000 stock/serializers.py:1469
 #: stock/serializers.py:1759 users/models.py:990
@@ -1053,7 +1076,7 @@ msgstr "Serienummers automatisch toewijzen"
 msgid "Automatically allocate required items with matching serial numbers"
 msgstr "Vereiste artikelen automatisch toewijzen met overeenkomende serienummers"
 
-#: build/serializers.py:436 order/serializers.py:888 stock/api.py:1074
+#: build/serializers.py:436 order/serializers.py:888 stock/api.py:1076
 #: stock/models.py:1674
 msgid "The following serial numbers already exist or are invalid"
 msgstr "De volgende serienummers bestaan al of zijn ongeldig"
@@ -1082,8 +1105,8 @@ msgstr "Reden voor annulering van bouworder(s)"
 msgid "Location for completed build outputs"
 msgstr "Locatie van voltooide productieuitvoeren"
 
-#: build/serializers.py:587 order/models.py:547 order/models.py:1134
-#: order/models.py:2355 order/serializers.py:801 order/serializers.py:1988
+#: build/serializers.py:587 order/models.py:509 order/models.py:1045
+#: order/models.py:2266 order/serializers.py:801 order/serializers.py:1987
 #: stock/serializers.py:603 stock/serializers.py:1007 stock/serializers.py:1064
 #: stock/serializers.py:1626 users/models.py:983
 msgid "Status"
@@ -1270,8 +1293,8 @@ msgstr "BOM onderdeel naam"
 msgid "Build"
 msgstr "Bouwen"
 
-#: build/serializers.py:1286 company/models.py:662 order/api.py:262
-#: order/api.py:480 order/serializers.py:591 stock/models.py:881
+#: build/serializers.py:1286 company/models.py:662 order/api.py:300
+#: order/api.py:501 order/serializers.py:591 stock/models.py:881
 #: stock/serializers.py:622
 msgid "Supplier Part"
 msgstr "Leveranciersonderdeel"
@@ -1301,7 +1324,7 @@ msgid "Allow Variants"
 msgstr "Varianten toestaan"
 
 #: build/serializers.py:1412 build/serializers.py:1416 part/models.py:4122
-#: part/models.py:4600 stock/api.py:828
+#: part/models.py:4600 stock/api.py:830
 msgid "BOM Item"
 msgstr "Stuklijstartikel"
 
@@ -1310,19 +1333,19 @@ msgid "Allocated Stock"
 msgstr "Toegewezen voorraad"
 
 #: build/serializers.py:1442 company/serializers.py:424
-#: order/serializers.py:1263 part/serializers.py:981 part/serializers.py:1693
+#: order/serializers.py:1263 part/serializers.py:930 part/serializers.py:1642
 msgid "On Order"
 msgstr "In bestelling"
 
-#: build/serializers.py:1444 order/serializers.py:1264 part/serializers.py:1695
+#: build/serializers.py:1444 order/serializers.py:1264 part/serializers.py:1644
 msgid "In Production"
 msgstr "In productie"
 
-#: build/serializers.py:1446 part/serializers.py:988
+#: build/serializers.py:1446 part/serializers.py:937
 msgid "External Stock"
 msgstr "Externe voorraad"
 
-#: build/serializers.py:1447 part/serializers.py:1720
+#: build/serializers.py:1447 part/serializers.py:1669
 msgid "Available Stock"
 msgstr "Beschikbare Voorraad"
 
@@ -1356,7 +1379,7 @@ msgstr "Geannuleerd"
 
 #: build/status_codes.py:15 generic/states/tests.py:23 importer/models.py:521
 #: importer/status_codes.py:27 order/status_codes.py:15
-#: order/status_codes.py:52 order/status_codes.py:83 report/models.py:687
+#: order/status_codes.py:52 order/status_codes.py:83 report/models.py:658
 msgid "Complete"
 msgstr "Voltooid"
 
@@ -1471,8 +1494,8 @@ msgstr "Gebruiker"
 msgid "Price break quantity"
 msgstr "Prijs pauze hoeveelheid"
 
-#: common/models.py:1248 company/serializers.py:567 order/models.py:1594
-#: order/models.py:2657
+#: common/models.py:1248 company/serializers.py:567 order/models.py:1505
+#: order/models.py:2561
 msgid "Price"
 msgstr "Prijs"
 
@@ -1494,7 +1517,7 @@ msgstr "Naam van deze webhook"
 
 #: common/models.py:1315 common/models.py:2135 common/models.py:2242
 #: company/models.py:164 company/models.py:799 machine/models.py:39
-#: part/models.py:1205 plugin/models.py:67 stock/api.py:588 users/models.py:180
+#: part/models.py:1205 plugin/models.py:67 stock/api.py:590 users/models.py:180
 #: users/models.py:995 users/serializers.py:247
 msgid "Active"
 msgstr "Actief"
@@ -1573,7 +1596,7 @@ msgstr "Titel"
 
 #: common/models.py:1622 common/models.py:1877 company/models.py:149
 #: company/models.py:445 company/models.py:512 company/models.py:816
-#: order/models.py:358 order/models.py:1547 order/models.py:1998
+#: order/models.py:357 order/models.py:1458 order/models.py:1909
 #: part/models.py:1072
 #: report/templates/report/inventree_build_order_report.html:164
 msgid "Link"
@@ -1913,7 +1936,7 @@ msgstr "Datum en tijd van de streepjescode scan"
 msgid "URL endpoint which processed the barcode"
 msgstr "Adres eindpunt dat de streepjescode verwerkt"
 
-#: common/models.py:2296 order/models.py:1584 plugin/serializers.py:89
+#: common/models.py:2296 order/models.py:1495 plugin/serializers.py:89
 msgid "Context"
 msgstr "Inhoud"
 
@@ -1956,7 +1979,7 @@ msgstr "{verbose_name} is geannuleerd"
 msgid "A order that is assigned to you was canceled"
 msgstr "Een bestelling die aan u is toegewezen is geannuleerd"
 
-#: common/notifications.py:346 common/notifications.py:353 order/api.py:528
+#: common/notifications.py:346 common/notifications.py:353 order/api.py:549
 msgid "Items Received"
 msgstr "Ontvangen items"
 
@@ -2384,8 +2407,8 @@ msgstr "Kopiëer Categorieparameter Sjablonen"
 msgid "Copy category parameter templates when creating a part"
 msgstr "Kopieer categorieparameter sjablonen bij het aanmaken van een onderdeel"
 
-#: common/setting/system.py:423 part/models.py:3978 report/models.py:324
-#: report/models.py:529 report/serializers.py:91 report/serializers.py:132
+#: common/setting/system.py:423 part/models.py:3978 report/models.py:298
+#: report/models.py:503 report/serializers.py:91 report/serializers.py:132
 #: stock/serializers.py:238
 msgid "Template"
 msgstr "Sjabloon"
@@ -2398,8 +2421,8 @@ msgstr "Onderdelen zijn standaard sjablonen"
 msgid "Parts can be assembled from other components by default"
 msgstr "Onderdelen kunnen standaard vanuit andere componenten worden samengesteld"
 
-#: common/setting/system.py:435 part/models.py:1176 part/serializers.py:1681
-#: part/serializers.py:1687
+#: common/setting/system.py:435 part/models.py:1176 part/serializers.py:1630
+#: part/serializers.py:1636
 msgid "Component"
 msgstr "Onderdeel"
 
@@ -2415,7 +2438,7 @@ msgstr "Koopbaar"
 msgid "Parts are purchaseable by default"
 msgstr "Onderdelen kunnen standaard gekocht worden"
 
-#: common/setting/system.py:447 part/models.py:1200 stock/api.py:589
+#: common/setting/system.py:447 part/models.py:1200 stock/api.py:591
 msgid "Salable"
 msgstr "Verkoopbaar"
 
@@ -2620,7 +2643,7 @@ msgid "Log errors which occur when generating reports"
 msgstr "Registreer fouten die optreden bij het genereren van rapporten"
 
 #: common/setting/system.py:638 plugin/builtin/labels/label_sheet.py:28
-#: report/models.py:332
+#: report/models.py:306
 msgid "Page Size"
 msgstr "Paginagrootte"
 
@@ -3452,12 +3475,12 @@ msgid "Supplier is Active"
 msgstr "Leverancier is actief"
 
 #: company/api.py:299 company/models.py:498 company/serializers.py:444
-#: part/serializers.py:620
+#: part/serializers.py:569
 msgid "Manufacturer"
 msgstr "Fabrikant"
 
 #: company/api.py:306 company/models.py:97 company/models.py:370
-#: stock/api.py:846
+#: stock/api.py:848
 msgid "Company"
 msgstr "Bedrijf"
 
@@ -3497,7 +3520,7 @@ msgstr "Telefoonnummer voor contact"
 msgid "Contact email address"
 msgstr "Contact e-mailadres"
 
-#: company/models.py:142 company/models.py:274 order/models.py:407
+#: company/models.py:142 company/models.py:274 order/models.py:413
 #: users/models.py:1002
 msgid "Contact"
 msgstr "Contact"
@@ -3542,7 +3565,7 @@ msgstr "Fabriceert dit bedrijf onderdelen?"
 msgid "Default currency used for this company"
 msgstr "Standaardvaluta die gebruikt wordt voor dit bedrijf"
 
-#: company/models.py:313 order/models.py:417
+#: company/models.py:313 order/models.py:423
 msgid "Address"
 msgstr "Adres"
 
@@ -3653,7 +3676,7 @@ msgid "Select manufacturer"
 msgstr "Fabrikant selecteren"
 
 #: company/models.py:505 company/serializers.py:466 order/serializers.py:658
-#: part/serializers.py:630
+#: part/serializers.py:579
 msgid "MPN"
 msgstr "Fabrikant artikel nummer"
 
@@ -3702,10 +3725,10 @@ msgid "Linked manufacturer part must reference the same base part"
 msgstr "Gekoppeld fabrikant onderdeel moet verwijzen naar hetzelfde basis onderdeel"
 
 #: company/models.py:787 company/serializers.py:436 company/serializers.py:454
-#: order/models.py:562 part/serializers.py:604
+#: order/models.py:524 part/serializers.py:553
 #: plugin/builtin/suppliers/digikey.py:25 plugin/builtin/suppliers/lcsc.py:26
 #: plugin/builtin/suppliers/mouser.py:24 plugin/builtin/suppliers/tme.py:26
-#: stock/api.py:513 templates/email/overdue_purchase_order.html:16
+#: stock/api.py:515 templates/email/overdue_purchase_order.html:16
 msgid "Supplier"
 msgstr "Leverancier"
 
@@ -3713,7 +3736,7 @@ msgstr "Leverancier"
 msgid "Select supplier"
 msgstr "Leverancier selecteren"
 
-#: company/models.py:794 part/serializers.py:615
+#: company/models.py:794 part/serializers.py:564
 msgid "Supplier stock keeping unit"
 msgstr "Voorraad beheers eenheid voor leveranciers"
 
@@ -3733,7 +3756,7 @@ msgstr "URL voor link externe leveranciers onderdeel"
 msgid "Supplier part description"
 msgstr "Omschrijving leveranciersdeel"
 
-#: company/models.py:833 order/serializers.py:813 order/serializers.py:2025
+#: company/models.py:833 order/serializers.py:813 order/serializers.py:2024
 #: part/models.py:4299 part/models.py:4640
 #: report/templates/report/inventree_bill_of_materials_report.html:140
 #: report/templates/report/inventree_purchase_order_report.html:32
@@ -3805,7 +3828,7 @@ msgstr "Standaardvaluta die gebruikt wordt voor deze leverancier"
 msgid "Company Name"
 msgstr "Bedrijfsnaam"
 
-#: company/serializers.py:420 part/serializers.py:980 stock/serializers.py:489
+#: company/serializers.py:420 part/serializers.py:929 stock/serializers.py:489
 msgid "In Stock"
 msgstr "Op voorraad"
 
@@ -4013,51 +4036,51 @@ msgstr "Gegevensbestand bevat te veel rijen"
 msgid "Value must be a valid dictionary object"
 msgstr "Waarde moet een geldig woordenboek teken zijn"
 
-#: machine/machine_types/label_printer.py:216
+#: machine/machine_types/label_printer.py:212
 msgid "Copies"
 msgstr "Kopieën"
 
-#: machine/machine_types/label_printer.py:217
+#: machine/machine_types/label_printer.py:213
 msgid "Number of copies to print for each label"
 msgstr "Aantal afdrukken voor elk label"
 
-#: machine/machine_types/label_printer.py:232
+#: machine/machine_types/label_printer.py:228
 msgid "Connected"
 msgstr "Verbonden"
 
-#: machine/machine_types/label_printer.py:233 order/api.py:1660
+#: machine/machine_types/label_printer.py:229 order/api.py:1666
 msgid "Unknown"
 msgstr "Onbekend"
 
-#: machine/machine_types/label_printer.py:234
+#: machine/machine_types/label_printer.py:230
 msgid "Printing"
 msgstr "Afdrukken"
 
-#: machine/machine_types/label_printer.py:235
+#: machine/machine_types/label_printer.py:231
 msgid "No media"
 msgstr "Geen media"
 
-#: machine/machine_types/label_printer.py:236
+#: machine/machine_types/label_printer.py:232
 msgid "Paper jam"
 msgstr "Het papier is vastgelopen"
 
-#: machine/machine_types/label_printer.py:237
+#: machine/machine_types/label_printer.py:233
 msgid "Disconnected"
 msgstr "Verbinding verbroken"
 
-#: machine/machine_types/label_printer.py:244
+#: machine/machine_types/label_printer.py:240
 msgid "Label Printer"
 msgstr "Label printer"
 
-#: machine/machine_types/label_printer.py:245
+#: machine/machine_types/label_printer.py:241
 msgid "Directly print labels for various items."
 msgstr "Direct labels afdrukken voor verschillende items."
 
-#: machine/machine_types/label_printer.py:251
+#: machine/machine_types/label_printer.py:247
 msgid "Printer Location"
 msgstr "Printer locatie"
 
-#: machine/machine_types/label_printer.py:252
+#: machine/machine_types/label_printer.py:248
 msgid "Scope the printer to a specific location"
 msgstr "Bereik de printer naar een specifieke locatie"
 
@@ -4117,7 +4140,7 @@ msgstr "Configuratie type"
 msgid "Order Reference"
 msgstr "Order Referentie"
 
-#: order/api.py:143 order/api.py:1121
+#: order/api.py:143 order/api.py:1127
 msgid "Outstanding"
 msgstr "Uitmuntend"
 
@@ -4125,7 +4148,7 @@ msgstr "Uitmuntend"
 msgid "Has Project Code"
 msgstr "Heeft een projectcode"
 
-#: order/api.py:173 order/models.py:389
+#: order/api.py:173 order/models.py:388
 msgid "Created By"
 msgstr "Aangemaakt Door"
 
@@ -4161,53 +4184,53 @@ msgstr "Doel datum voor"
 msgid "Target Date After"
 msgstr "Doel datum na"
 
-#: order/api.py:226
+#: order/api.py:264
 msgid "Has Pricing"
 msgstr "Heeft prijsstelling"
 
-#: order/api.py:275 order/api.py:742 order/api.py:1356
+#: order/api.py:313 order/api.py:763 order/api.py:1362
 msgid "Completed Before"
 msgstr "Voltooid voor"
 
-#: order/api.py:279 order/api.py:746 order/api.py:1360
+#: order/api.py:317 order/api.py:767 order/api.py:1366
 msgid "Completed After"
 msgstr "Voltooid na"
 
-#: order/api.py:463 order/api.py:859 order/api.py:1085 order/models.py:1647
-#: order/models.py:1765 order/models.py:1816 order/models.py:1944
-#: order/models.py:2110 order/models.py:2613 order/models.py:2679
+#: order/api.py:484 order/api.py:865 order/api.py:1091 order/models.py:1558
+#: order/models.py:1676 order/models.py:1727 order/models.py:1855
+#: order/models.py:2021 order/models.py:2517 order/models.py:2583
 msgid "Order"
 msgstr "Bestellen"
 
-#: order/api.py:467 order/api.py:897
+#: order/api.py:488 order/api.py:903
 msgid "Order Complete"
 msgstr "Bestelling voltooid"
 
-#: order/api.py:499 order/serializers.py:666
+#: order/api.py:520 order/serializers.py:666
 msgid "Internal Part"
 msgstr "Intern onderdeel"
 
-#: order/api.py:518
+#: order/api.py:539
 msgid "Order Pending"
 msgstr "Bestelling in behandeling"
 
-#: order/api.py:882
+#: order/api.py:888
 msgid "Completed"
 msgstr "Voltooid"
 
-#: order/api.py:1137
+#: order/api.py:1143
 msgid "Has Shipment"
 msgstr "Heeft verzending"
 
-#: order/api.py:1654 order/models.py:446 order/models.py:1648
-#: order/models.py:1766
+#: order/api.py:1660 order/models.py:452 order/models.py:1559
+#: order/models.py:1677
 #: report/templates/report/inventree_purchase_order_report.html:14
 #: stock/serializers.py:123 templates/email/overdue_purchase_order.html:15
 msgid "Purchase Order"
 msgstr "Inkooporder"
 
-#: order/api.py:1656 order/models.py:1020 order/models.py:1817
-#: order/models.py:1945 order/models.py:2111
+#: order/api.py:1662 order/models.py:975 order/models.py:1728
+#: order/models.py:1856 order/models.py:2022
 #: report/templates/report/inventree_build_order_report.html:135
 #: report/templates/report/inventree_sales_order_report.html:14
 #: report/templates/report/inventree_sales_order_shipment_report.html:15
@@ -4215,452 +4238,452 @@ msgstr "Inkooporder"
 msgid "Sales Order"
 msgstr "Verkooporder"
 
-#: order/api.py:1658 order/models.py:2282 order/models.py:2614
-#: order/models.py:2680
+#: order/api.py:1664 order/models.py:2193 order/models.py:2518
+#: order/models.py:2584
 #: report/templates/report/inventree_return_order_report.html:13
 msgid "Return Order"
 msgstr "Retour bestelling"
 
-#: order/models.py:89
+#: order/models.py:88
 #: report/templates/report/inventree_purchase_order_report.html:31
 #: report/templates/report/inventree_sales_order_report.html:31
 msgid "Total Price"
 msgstr "Totaalprijs"
 
-#: order/models.py:90
+#: order/models.py:89
 msgid "Total price for this order"
 msgstr "Totaalprijs van deze bestelling"
 
-#: order/models.py:95 order/serializers.py:75
+#: order/models.py:94 order/serializers.py:75
 msgid "Order Currency"
 msgstr "Valuta bestelling"
 
-#: order/models.py:98 order/serializers.py:76
+#: order/models.py:97 order/serializers.py:76
 msgid "Currency for this order (leave blank to use company default)"
 msgstr "Valuta voor deze order (laat leeg om de standaard van het bedrijf te gebruiken)"
 
-#: order/models.py:237
+#: order/models.py:236
 msgid "This order is locked and cannot be modified"
 msgstr "Deze bestelling is vergrendeld en kan niet worden gewijzigd"
 
-#: order/models.py:284
+#: order/models.py:283
 msgid "Contact does not match selected company"
 msgstr "Contact komt niet overeen met het geselecteerde bedrijf"
 
-#: order/models.py:291
+#: order/models.py:290
 msgid "Start date must be before target date"
 msgstr "Startdatum moet voor einddatum liggen"
 
-#: order/models.py:344
+#: order/models.py:343
 msgid "Order description (optional)"
 msgstr "Bestelling beschrijving (optioneel)"
 
-#: order/models.py:353
+#: order/models.py:352
 msgid "Select project code for this order"
 msgstr "Selecteer projectcode voor deze bestelling"
 
-#: order/models.py:359 order/models.py:1548 order/models.py:1999
+#: order/models.py:358 order/models.py:1459 order/models.py:1910
 msgid "Link to external page"
 msgstr "Link naar externe pagina"
 
-#: order/models.py:366
+#: order/models.py:365
 msgid "Start date"
 msgstr "Start datum"
 
-#: order/models.py:367
+#: order/models.py:366
 msgid "Scheduled start date for this order"
 msgstr "Geplande startdatum voor deze bestelling"
 
-#: order/models.py:373 order/models.py:1555 order/serializers.py:266
+#: order/models.py:372 order/models.py:1466 order/serializers.py:267
 #: report/templates/report/inventree_build_order_report.html:125
 msgid "Target Date"
 msgstr "Streefdatum"
 
-#: order/models.py:375
+#: order/models.py:374
 msgid "Expected date for order delivery. Order will be overdue after this date."
 msgstr "Verwachte datum voor levering van de bestelling. De bestelling wordt achterstallig na deze datum."
 
-#: order/models.py:397
-msgid "User or group responsible for this order"
-msgstr "Gebruiker of groep verantwoordelijk voor deze order"
-
-#: order/models.py:408
-msgid "Point of contact for this order"
-msgstr "Contactpunt voor deze volgorde"
-
-#: order/models.py:418
-msgid "Company address for this order"
-msgstr "Bedrijf adres voor deze bestelling"
-
-#: order/models.py:538 order/models.py:1110
-msgid "Order reference"
-msgstr "Orderreferentie"
-
-#: order/models.py:548
-msgid "Purchase order status"
-msgstr "Inkooporder status"
-
-#: order/models.py:563
-msgid "Company from which the items are being ordered"
-msgstr "Bedrijf waar de artikelen van worden besteld"
-
-#: order/models.py:574
-msgid "Supplier Reference"
-msgstr "Leveranciersreferentie"
-
-#: order/models.py:575
-msgid "Supplier order reference code"
-msgstr "Order referentiecode van leverancier"
-
-#: order/models.py:584
-msgid "received by"
-msgstr "ontvangen door"
-
-#: order/models.py:590 order/models.py:2369
+#: order/models.py:394
 msgid "Issue Date"
 msgstr "Datum van uitgifte"
 
-#: order/models.py:591 order/models.py:2370
+#: order/models.py:395
 msgid "Date order was issued"
 msgstr "Order uitgegeven op datum"
 
-#: order/models.py:598 order/models.py:2377
+#: order/models.py:403
+msgid "User or group responsible for this order"
+msgstr "Gebruiker of groep verantwoordelijk voor deze order"
+
+#: order/models.py:414
+msgid "Point of contact for this order"
+msgstr "Contactpunt voor deze volgorde"
+
+#: order/models.py:424
+msgid "Company address for this order"
+msgstr "Bedrijf adres voor deze bestelling"
+
+#: order/models.py:500 order/models.py:1021
+msgid "Order reference"
+msgstr "Orderreferentie"
+
+#: order/models.py:510
+msgid "Purchase order status"
+msgstr "Inkooporder status"
+
+#: order/models.py:525
+msgid "Company from which the items are being ordered"
+msgstr "Bedrijf waar de artikelen van worden besteld"
+
+#: order/models.py:536
+msgid "Supplier Reference"
+msgstr "Leveranciersreferentie"
+
+#: order/models.py:537
+msgid "Supplier order reference code"
+msgstr "Order referentiecode van leverancier"
+
+#: order/models.py:546
+msgid "received by"
+msgstr "ontvangen door"
+
+#: order/models.py:553 order/models.py:2281
 msgid "Date order was completed"
 msgstr "Order voltooid op datum"
 
-#: order/models.py:607 order/models.py:1695
+#: order/models.py:562 order/models.py:1606
 msgid "Destination"
 msgstr "Bestemming"
 
-#: order/models.py:608 order/models.py:1699
+#: order/models.py:563 order/models.py:1610
 msgid "Destination for received items"
 msgstr "Bestemming voor ontvangen items"
 
-#: order/models.py:654
+#: order/models.py:609
 msgid "Part supplier must match PO supplier"
 msgstr "Onderdeelleverancier moet overeenkomen met de Inkooporderleverancier"
 
-#: order/models.py:912
+#: order/models.py:867
 msgid "Quantity must be a positive number"
 msgstr "Hoeveelheid moet een positief getal zijn"
 
-#: order/models.py:1121 order/models.py:2342 stock/models.py:923
+#: order/models.py:1032 order/models.py:2253 stock/models.py:923
 #: stock/models.py:924 stock/serializers.py:1373
 #: templates/email/overdue_sales_order.html:16
 msgid "Customer"
 msgstr "Klant"
 
-#: order/models.py:1122
+#: order/models.py:1033
 msgid "Company to which the items are being sold"
 msgstr "Bedrijf waaraan de artikelen worden verkocht"
 
-#: order/models.py:1135
+#: order/models.py:1046
 msgid "Sales order status"
 msgstr "Verkooporder status"
 
-#: order/models.py:1146 order/models.py:2362
+#: order/models.py:1057 order/models.py:2273
 msgid "Customer Reference "
 msgstr "Klantreferentie "
 
-#: order/models.py:1147 order/models.py:2363
+#: order/models.py:1058 order/models.py:2274
 msgid "Customer order reference code"
 msgstr "Klant order referentiecode"
 
-#: order/models.py:1151 order/models.py:1951
+#: order/models.py:1062 order/models.py:1862
 msgid "Shipment Date"
 msgstr "Verzenddatum"
 
-#: order/models.py:1160
+#: order/models.py:1071
 msgid "shipped by"
 msgstr "verzonden door"
 
-#: order/models.py:1199
+#: order/models.py:1110
 msgid "Order is already complete"
 msgstr "Bestelling is al afgerond"
 
-#: order/models.py:1202
+#: order/models.py:1113
 msgid "Order is already cancelled"
 msgstr "Order is al geannuleerd"
 
-#: order/models.py:1206
+#: order/models.py:1117
 msgid "Only an open order can be marked as complete"
 msgstr "Alleen een open bestelling kan als voltooid worden gemarkeerd"
 
-#: order/models.py:1210
+#: order/models.py:1121
 msgid "Order cannot be completed as there are incomplete shipments"
 msgstr "Bestelling kan niet worden voltooid omdat er onvolledige verzendingen aanwezig zijn"
 
-#: order/models.py:1215
+#: order/models.py:1126
 msgid "Order cannot be completed as there are incomplete allocations"
 msgstr "Order kan niet worden voltooid omdat er onvolledige artikelen aanwezig zijn"
 
-#: order/models.py:1220
+#: order/models.py:1131
 msgid "Order cannot be completed as there are incomplete line items"
 msgstr "Order kan niet worden voltooid omdat er onvolledige artikelen aanwezig zijn"
 
-#: order/models.py:1497 order/models.py:1510
+#: order/models.py:1408 order/models.py:1421
 msgid "The order is locked and cannot be modified"
 msgstr "De bestelling is vergrendeld en kan niet worden gewijzigd"
 
-#: order/models.py:1518
+#: order/models.py:1429
 msgid "Item quantity"
 msgstr "Hoeveelheid artikelen"
 
-#: order/models.py:1535
+#: order/models.py:1446
 msgid "Line item reference"
 msgstr "Artikelregel referentie"
 
-#: order/models.py:1542
+#: order/models.py:1453
 msgid "Line item notes"
 msgstr "Artikel notities"
 
-#: order/models.py:1557
+#: order/models.py:1468
 msgid "Target date for this line item (leave blank to use the target date from the order)"
 msgstr "Doeldatum voor dit regelitem (laat leeg om de doeldatum van de bestelling te gebruiken)"
 
-#: order/models.py:1578
+#: order/models.py:1489
 msgid "Line item description (optional)"
 msgstr "Regelomschrijving (optioneel)"
 
-#: order/models.py:1585
+#: order/models.py:1496
 msgid "Additional context for this line"
 msgstr "Additionele context voor deze regel"
 
-#: order/models.py:1595
+#: order/models.py:1506
 msgid "Unit price"
 msgstr "Stukprijs"
 
-#: order/models.py:1609
+#: order/models.py:1520
 msgid "Purchase Order Line Item"
 msgstr "Inkooporder regel item"
 
-#: order/models.py:1633
+#: order/models.py:1544
 msgid "Supplier part must match supplier"
 msgstr "Leveranciersonderdeel moet overeenkomen met leverancier"
 
-#: order/models.py:1667
+#: order/models.py:1578
 msgid "Supplier part"
 msgstr "Leveranciersonderdeel"
 
-#: order/models.py:1674
+#: order/models.py:1585
 msgid "Received"
 msgstr "Ontvangen"
 
-#: order/models.py:1675
+#: order/models.py:1586
 msgid "Number of items received"
 msgstr "Aantal ontvangen artikelen"
 
-#: order/models.py:1683 stock/models.py:1046 stock/serializers.py:670
+#: order/models.py:1594 stock/models.py:1046 stock/serializers.py:670
 msgid "Purchase Price"
 msgstr "Inkoopprijs"
 
-#: order/models.py:1684
+#: order/models.py:1595
 msgid "Unit purchase price"
 msgstr "Aankoopprijs per stuk"
 
-#: order/models.py:1754
+#: order/models.py:1665
 msgid "Purchase Order Extra Line"
 msgstr "Extra regel inkooporder"
 
-#: order/models.py:1783
+#: order/models.py:1694
 msgid "Sales Order Line Item"
 msgstr "Verkooporder regel item"
 
-#: order/models.py:1804
+#: order/models.py:1715
 msgid "Virtual part cannot be assigned to a sales order"
 msgstr "Virtueel onderdeel kan niet worden toegewezen aan een verkooporder"
 
-#: order/models.py:1809
+#: order/models.py:1720
 msgid "Only salable parts can be assigned to a sales order"
 msgstr "Alleen verkoopbare onderdelen kunnen aan een verkooporder worden toegewezen"
 
-#: order/models.py:1835
+#: order/models.py:1746
 msgid "Sale Price"
 msgstr "Verkoopprijs"
 
-#: order/models.py:1836
+#: order/models.py:1747
 msgid "Unit sale price"
 msgstr "Prijs per stuk"
 
-#: order/models.py:1845 order/status_codes.py:50
+#: order/models.py:1756 order/status_codes.py:50
 msgid "Shipped"
 msgstr "Verzonden"
 
-#: order/models.py:1846
+#: order/models.py:1757
 msgid "Shipped quantity"
 msgstr "Verzonden hoeveelheid"
 
-#: order/models.py:1920
+#: order/models.py:1831
 msgid "Sales Order Shipment"
 msgstr "Verzending van verkooporder"
 
-#: order/models.py:1952
+#: order/models.py:1863
 msgid "Date of shipment"
 msgstr "Datum van verzending"
 
-#: order/models.py:1958
+#: order/models.py:1869
 msgid "Delivery Date"
 msgstr "Leveringsdatum"
 
-#: order/models.py:1959
+#: order/models.py:1870
 msgid "Date of delivery of shipment"
 msgstr "Datum van levering van zending"
 
-#: order/models.py:1967
+#: order/models.py:1878
 msgid "Checked By"
 msgstr "Gecontroleerd door"
 
-#: order/models.py:1968
+#: order/models.py:1879
 msgid "User who checked this shipment"
 msgstr "Gebruiker die deze zending gecontroleerd heeft"
 
-#: order/models.py:1975 order/models.py:2207 order/serializers.py:1677
+#: order/models.py:1886 order/models.py:2118 order/serializers.py:1677
 #: order/serializers.py:1801
 #: report/templates/report/inventree_sales_order_shipment_report.html:14
 msgid "Shipment"
 msgstr "Zending"
 
-#: order/models.py:1976
+#: order/models.py:1887
 msgid "Shipment number"
 msgstr "Zendingsnummer"
 
-#: order/models.py:1984
+#: order/models.py:1895
 msgid "Tracking Number"
 msgstr "Volgnummer"
 
-#: order/models.py:1985
+#: order/models.py:1896
 msgid "Shipment tracking information"
 msgstr "Zending volginformatie"
 
-#: order/models.py:1992
+#: order/models.py:1903
 msgid "Invoice Number"
 msgstr "Factuurnummer"
 
-#: order/models.py:1993
+#: order/models.py:1904
 msgid "Reference number for associated invoice"
 msgstr "Referentienummer voor bijbehorende factuur"
 
-#: order/models.py:2016
+#: order/models.py:1927
 msgid "Shipment has already been sent"
 msgstr "Verzending is al verzonden"
 
-#: order/models.py:2019
+#: order/models.py:1930
 msgid "Shipment has no allocated stock items"
 msgstr "Zending heeft geen toegewezen voorraadartikelen"
 
-#: order/models.py:2099
+#: order/models.py:2010
 msgid "Sales Order Extra Line"
 msgstr "Verkooporder extra regel"
 
-#: order/models.py:2128
+#: order/models.py:2039
 msgid "Sales Order Allocation"
 msgstr "Toewijzing verkooporder"
 
-#: order/models.py:2151 order/models.py:2153
+#: order/models.py:2062 order/models.py:2064
 msgid "Stock item has not been assigned"
 msgstr "Voorraadartikel is niet toegewezen"
 
-#: order/models.py:2160
+#: order/models.py:2071
 msgid "Cannot allocate stock item to a line with a different part"
 msgstr "Kan het voorraadartikel niet toewijzen aan een regel met een ander onderdeel"
 
-#: order/models.py:2163
+#: order/models.py:2074
 msgid "Cannot allocate stock to a line without a part"
 msgstr "Kan voorraad niet toewijzen aan een regel zonder onderdeel"
 
-#: order/models.py:2166
+#: order/models.py:2077
 msgid "Allocation quantity cannot exceed stock quantity"
 msgstr "Toewijzingshoeveelheid kan niet hoger zijn dan de voorraadhoeveelheid"
 
-#: order/models.py:2185 order/serializers.py:1547
+#: order/models.py:2096 order/serializers.py:1547
 msgid "Quantity must be 1 for serialized stock item"
 msgstr "Hoeveelheid moet 1 zijn voor geserialiseerd voorraadartikel"
 
-#: order/models.py:2188
+#: order/models.py:2099
 msgid "Sales order does not match shipment"
 msgstr "Verkooporder komt niet overeen met zending"
 
-#: order/models.py:2189 plugin/base/barcodes/api.py:651
+#: order/models.py:2100 plugin/base/barcodes/api.py:651
 msgid "Shipment does not match sales order"
 msgstr "Verzending komt niet overeen met verkooporder"
 
-#: order/models.py:2197
+#: order/models.py:2108
 msgid "Line"
 msgstr "Regel"
 
-#: order/models.py:2208
+#: order/models.py:2119
 msgid "Sales order shipment reference"
 msgstr "Verzendreferentie verkooporder"
 
-#: order/models.py:2221 order/models.py:2621
+#: order/models.py:2132 order/models.py:2525
 msgid "Item"
 msgstr "Artikel"
 
-#: order/models.py:2222
+#: order/models.py:2133
 msgid "Select stock item to allocate"
 msgstr "Selecteer voorraadartikel om toe te wijzen"
 
-#: order/models.py:2231
+#: order/models.py:2142
 msgid "Enter stock allocation quantity"
 msgstr "Voer voorraadtoewijzingshoeveelheid in"
 
-#: order/models.py:2331
+#: order/models.py:2242
 msgid "Return Order reference"
 msgstr "Retour order referentie"
 
-#: order/models.py:2343
+#: order/models.py:2254
 msgid "Company from which items are being returned"
 msgstr "Bedrijf van waaruit items worden teruggestuurd"
 
-#: order/models.py:2356
+#: order/models.py:2267
 msgid "Return order status"
 msgstr "Retour bestelling status"
 
-#: order/models.py:2579
+#: order/models.py:2483
 msgid "Return Order Line Item"
 msgstr "Retourneer bestelregel item"
 
-#: order/models.py:2592
+#: order/models.py:2496
 msgid "Stock item must be specified"
 msgstr "Voorraad item moet worden opgegeven"
 
-#: order/models.py:2596
+#: order/models.py:2500
 msgid "Return quantity exceeds stock quantity"
 msgstr "Retour hoeveelheid overschrijdt voorraad hoeveelheid"
 
-#: order/models.py:2601
+#: order/models.py:2505
 msgid "Return quantity must be greater than zero"
 msgstr "Het retour aantal moet groter zijn dan nul"
 
-#: order/models.py:2606
+#: order/models.py:2510
 msgid "Invalid quantity for serialized stock item"
 msgstr "Ongeldige hoeveelheid voor geserialiseerde voorraad"
 
-#: order/models.py:2622
+#: order/models.py:2526
 msgid "Select item to return from customer"
 msgstr "Selecteer te retourneren product van de klant"
 
-#: order/models.py:2637
+#: order/models.py:2541
 msgid "Received Date"
 msgstr "Ontvangst datum"
 
-#: order/models.py:2638
+#: order/models.py:2542
 msgid "The date this this return item was received"
 msgstr "De datum waarop dit retour item is ontvangen"
 
-#: order/models.py:2650
+#: order/models.py:2554
 msgid "Outcome"
 msgstr "Resultaat"
 
-#: order/models.py:2651
+#: order/models.py:2555
 msgid "Outcome for this line item"
 msgstr "Resultaat van deze regel item"
 
-#: order/models.py:2658
+#: order/models.py:2562
 msgid "Cost associated with return or repair for this line item"
 msgstr "Kosten geassocieerd met teruggave of reparatie voor deze regel item"
 
-#: order/models.py:2668
+#: order/models.py:2572
 msgid "Return Order Extra Line"
 msgstr "Retourneren extra regel"
 
@@ -4707,7 +4730,7 @@ msgstr "Artikel dupliceren"
 msgid "Specify options for duplicating this order"
 msgstr "Specificeer opties voor het dupliceren van deze bestelling"
 
-#: order/serializers.py:246
+#: order/serializers.py:247
 msgid "Invalid order ID"
 msgstr "Ongeldige  order ID"
 
@@ -4752,7 +4775,7 @@ msgstr "Items samenvoegen"
 msgid "Merge items with the same part, destination and target date into one line item"
 msgstr "Items met hetzelfde onderdeel, bestemming en doeldatum samenvoegen in één regelitem"
 
-#: order/serializers.py:655 part/serializers.py:614
+#: order/serializers.py:655 part/serializers.py:563
 msgid "SKU"
 msgstr "SKU"
 
@@ -4788,7 +4811,7 @@ msgstr "Artikel"
 msgid "Line item does not match purchase order"
 msgstr "Artikelregel komt niet overeen met inkooporder"
 
-#: order/serializers.py:760 order/serializers.py:911 order/serializers.py:2021
+#: order/serializers.py:760 order/serializers.py:911 order/serializers.py:2020
 msgid "Select destination location for received items"
 msgstr "Selecteer bestemmingslocatie voor ontvangen artikelen"
 
@@ -4812,7 +4835,7 @@ msgstr "Voer serienummers in voor inkomende voorraadartikelen"
 msgid "Override packaging information for incoming stock items"
 msgstr "Overschrijf verpakkingsinformatie voor binnenkomende voorraad"
 
-#: order/serializers.py:814 order/serializers.py:2026
+#: order/serializers.py:814 order/serializers.py:2025
 msgid "Additional note for incoming stock items"
 msgstr "Extra opmerking voor inkomende voorraad items"
 
@@ -4832,7 +4855,7 @@ msgstr "Streepjescode is al in gebruik"
 msgid "An integer quantity must be provided for trackable parts"
 msgstr "Hoeveelheid als geheel getal vereist voor traceerbare onderdelen"
 
-#: order/serializers.py:928 order/serializers.py:2045
+#: order/serializers.py:928 order/serializers.py:2044
 msgid "Line items must be provided"
 msgstr "Artikelen moeten worden opgegeven"
 
@@ -4892,32 +4915,32 @@ msgstr "Geen overeenkomst gevonden voor de volgende serienummers"
 msgid "The following serial numbers are unavailable"
 msgstr "De volgende serienummers zijn niet beschikbaar"
 
-#: order/serializers.py:1982
+#: order/serializers.py:1981
 msgid "Return order line item"
 msgstr "Retourneer regel item"
 
-#: order/serializers.py:1989 stock/serializers.py:1008
+#: order/serializers.py:1988 stock/serializers.py:1008
 #: stock/serializers.py:1627
 msgid "Stock item status code"
 msgstr "Voorraad status code"
 
-#: order/serializers.py:1997
+#: order/serializers.py:1996
 msgid "Line item does not match return order"
 msgstr "Artikelregel komt niet overeen met inkooporder"
 
-#: order/serializers.py:2000
+#: order/serializers.py:1999
 msgid "Line item has already been received"
 msgstr "Regel item is al ontvangen"
 
-#: order/serializers.py:2037
+#: order/serializers.py:2036
 msgid "Items can only be received against orders which are in progress"
 msgstr "Artikelen kunnen alleen worden ontvangen tegen lopende bestellingen"
 
-#: order/serializers.py:2129
+#: order/serializers.py:2128
 msgid "Quantity to return"
 msgstr "Hoeveelheid te retourneren"
 
-#: order/serializers.py:2141
+#: order/serializers.py:2140
 msgid "Line price currency"
 msgstr "Lijn prijs valuta"
 
@@ -5011,10 +5034,6 @@ msgstr "Bovenliggend"
 msgid "Filter by parent category"
 msgstr "Filter op bovenliggende categorie"
 
-#: part/api.py:212
-msgid "Exclude Tree"
-msgstr "Boomstructuur uitsluiten"
-
 #: part/api.py:214
 msgid "Exclude sub-categories under the specified category"
 msgstr "Subcategorieën uitsluiten in de opgegeven categorie"
@@ -5063,15 +5082,15 @@ msgstr "Heeft revisies"
 msgid "BOM Valid"
 msgstr "BOM Valid"
 
-#: part/api.py:1773
+#: part/api.py:1766
 msgid "Assembly part is testable"
 msgstr "Assemblage deel is testbaar"
 
-#: part/api.py:1782
+#: part/api.py:1775
 msgid "Component part is testable"
 msgstr "Component onderdeel is testbaar"
 
-#: part/api.py:1833
+#: part/api.py:1826
 msgid "Uses"
 msgstr "Gebruik"
 
@@ -5121,7 +5140,7 @@ msgid "You cannot make this part category structural because some parts are alre
 msgstr "U kunt deze voorraadlocatie niet structureel maken omdat sommige voorraadartikelen er al in liggen!"
 
 #: part/models.py:418 part/serializers.py:128 part/serializers.py:337
-#: part/serializers.py:481 users/models.py:201
+#: users/models.py:201
 msgid "Parts"
 msgstr "Onderdelen"
 
@@ -5236,7 +5255,7 @@ msgstr "Deel sleutelwoorden om de zichtbaarheid van de zoekresultaten te verbete
 msgid "Part category"
 msgstr "Onderdeel Categorie"
 
-#: part/models.py:1047 part/serializers.py:969
+#: part/models.py:1047 part/serializers.py:918
 #: report/templates/report/inventree_stock_location_report.html:103
 msgid "IPN"
 msgstr "IPN"
@@ -5245,7 +5264,7 @@ msgstr "IPN"
 msgid "Part revision or version number"
 msgstr "Onderdeel revisie of versienummer"
 
-#: part/models.py:1056 report/models.py:184
+#: part/models.py:1056 report/models.py:157
 msgid "Revision"
 msgstr "Revisie"
 
@@ -5277,7 +5296,7 @@ msgstr "Standaard verval datum"
 msgid "Expiry time (in days) for stock items of this part"
 msgstr "Verlooptijd (in dagen) voor voorraadartikelen van dit deel"
 
-#: part/models.py:1154 part/serializers.py:998
+#: part/models.py:1154 part/serializers.py:947
 msgid "Minimum Stock"
 msgstr "Minimum voorraad"
 
@@ -5614,7 +5633,7 @@ msgstr "Test beschrijving"
 msgid "Enter description for this test"
 msgstr "Voer beschrijving in voor deze test"
 
-#: part/models.py:3635 report/models.py:239
+#: part/models.py:3635 report/models.py:213
 msgid "Enabled"
 msgstr "Ingeschakeld"
 
@@ -5898,309 +5917,301 @@ msgstr "Bestand is geen afbeelding"
 msgid "Number of parts using this template"
 msgstr "Aantal onderdelen die deze sjabloon gebruiken"
 
-#: part/serializers.py:487
-msgid "No parts selected"
-msgstr "Geen onderdelen geselecteerd"
-
-#: part/serializers.py:497
-msgid "Select category"
-msgstr "Selecteer categorie"
-
-#: part/serializers.py:532
+#: part/serializers.py:481
 msgid "Original Part"
 msgstr "Oorspronkelijk onderdeel"
 
-#: part/serializers.py:533
+#: part/serializers.py:482
 msgid "Select original part to duplicate"
 msgstr "Selecteer origineel onderdeel om te dupliceren"
 
-#: part/serializers.py:538
+#: part/serializers.py:487
 msgid "Copy Image"
 msgstr "Afbeelding kopiëren"
 
-#: part/serializers.py:539
+#: part/serializers.py:488
 msgid "Copy image from original part"
 msgstr "Afbeelding kopiëren van het oorspronkelijke onderdeel"
 
-#: part/serializers.py:545
+#: part/serializers.py:494
 msgid "Copy BOM"
 msgstr "Copy BOM"
 
-#: part/serializers.py:546
+#: part/serializers.py:495
 msgid "Copy bill of materials from original part"
 msgstr "Kopieer materiaal van het oorspronkelijke deel"
 
-#: part/serializers.py:552
+#: part/serializers.py:501
 msgid "Copy Parameters"
 msgstr "Parameters kopiëren"
 
-#: part/serializers.py:553
+#: part/serializers.py:502
 msgid "Copy parameter data from original part"
 msgstr "Parameter data kopiëren van het originele onderdeel"
 
-#: part/serializers.py:559
+#: part/serializers.py:508
 msgid "Copy Notes"
 msgstr "Notities kopiëren"
 
-#: part/serializers.py:560
+#: part/serializers.py:509
 msgid "Copy notes from original part"
 msgstr "Kopieer notities van het originele deel"
 
-#: part/serializers.py:578
+#: part/serializers.py:527
 msgid "Initial Stock Quantity"
 msgstr "Eerste voorraad hoeveelheid"
 
-#: part/serializers.py:580
+#: part/serializers.py:529
 msgid "Specify initial stock quantity for this Part. If quantity is zero, no stock is added."
 msgstr "Specificeer de initiële voorraad hoeveelheid voor dit onderdeel. Als het aantal nul is, wordt er geen voorraad toegevoegd."
 
-#: part/serializers.py:587
+#: part/serializers.py:536
 msgid "Initial Stock Location"
 msgstr "Eerste voorraad locatie"
 
-#: part/serializers.py:588
+#: part/serializers.py:537
 msgid "Specify initial stock location for this Part"
 msgstr "Specificeer locatie van de eerste voorraad voor dit onderdeel"
 
-#: part/serializers.py:605
+#: part/serializers.py:554
 msgid "Select supplier (or leave blank to skip)"
 msgstr "Selecteer leverancier (of laat leeg om niets in te vullen)"
 
-#: part/serializers.py:621
+#: part/serializers.py:570
 msgid "Select manufacturer (or leave blank to skip)"
 msgstr "Selecteer fabrikant (of laat leeg om niets in te vullen)"
 
-#: part/serializers.py:631
+#: part/serializers.py:580
 msgid "Manufacturer part number"
 msgstr "Fabrikant artikel nummer"
 
-#: part/serializers.py:638
+#: part/serializers.py:587
 msgid "Selected company is not a valid supplier"
 msgstr "Geselecteerde onderneming is geen geldige leverancier"
 
-#: part/serializers.py:647
+#: part/serializers.py:596
 msgid "Selected company is not a valid manufacturer"
 msgstr "Geselecteerde bedrijf is geen geldige fabrikant"
 
-#: part/serializers.py:658
+#: part/serializers.py:607
 msgid "Manufacturer part matching this MPN already exists"
 msgstr "Fabrikant deel dat overeenkomt met deze MPN bestaat al"
 
-#: part/serializers.py:665
+#: part/serializers.py:614
 msgid "Supplier part matching this SKU already exists"
 msgstr "Leveranciersdeel dat overeenkomt met deze SKU bestaat al"
 
-#: part/serializers.py:954 part/stocktake.py:222
+#: part/serializers.py:903 part/stocktake.py:222
 msgid "Category Name"
 msgstr "Categorie naam"
 
-#: part/serializers.py:979
+#: part/serializers.py:928
 msgid "Building"
 msgstr "Bouwen"
 
-#: part/serializers.py:984 part/stocktake.py:223 stock/serializers.py:1050
+#: part/serializers.py:933 part/stocktake.py:223 stock/serializers.py:1050
 #: stock/serializers.py:1228 users/models.py:204
 msgid "Stock Items"
 msgstr "Voorraadartikelen"
 
-#: part/serializers.py:985
+#: part/serializers.py:934
 msgid "Revisions"
 msgstr "Revisies"
 
-#: part/serializers.py:986
+#: part/serializers.py:935
 msgid "Suppliers"
 msgstr "Leveranciers"
 
-#: part/serializers.py:987 templates/email/low_stock_notification.html:16
+#: part/serializers.py:936 templates/email/low_stock_notification.html:16
 msgid "Total Stock"
 msgstr "Totale Voorraad"
 
-#: part/serializers.py:990
+#: part/serializers.py:939
 msgid "Unallocated Stock"
 msgstr "Niet toegewezen voorraad"
 
-#: part/serializers.py:995
+#: part/serializers.py:944
 msgid "Variant Stock"
 msgstr "Variant voorraad"
 
-#: part/serializers.py:1027
+#: part/serializers.py:976
 msgid "Duplicate Part"
 msgstr "Dupliceer onderdeel"
 
-#: part/serializers.py:1028
+#: part/serializers.py:977
 msgid "Copy initial data from another Part"
 msgstr "Kopieer eerste gegevens uit een ander onderdeel"
 
-#: part/serializers.py:1034
+#: part/serializers.py:983
 msgid "Initial Stock"
 msgstr "Eerste voorraad"
 
-#: part/serializers.py:1035
+#: part/serializers.py:984
 msgid "Create Part with initial stock quantity"
 msgstr "Maak onderdeel met eerste voorraad"
 
-#: part/serializers.py:1041
+#: part/serializers.py:990
 msgid "Supplier Information"
 msgstr "Leveranciersgegevens"
 
-#: part/serializers.py:1042
+#: part/serializers.py:991
 msgid "Add initial supplier information for this part"
 msgstr "Aanvankelijke leveranciersinformatie voor dit deel toevoegen"
 
-#: part/serializers.py:1050
+#: part/serializers.py:999
 msgid "Copy Category Parameters"
 msgstr "Categorie parameters kopiëren"
 
-#: part/serializers.py:1051
+#: part/serializers.py:1000
 msgid "Copy parameter templates from selected part category"
 msgstr "Parameter sjablonen kopiëren uit geselecteerde onderdeel categorie"
 
-#: part/serializers.py:1056
+#: part/serializers.py:1005
 msgid "Existing Image"
 msgstr "Bestaande afbeelding"
 
-#: part/serializers.py:1057
+#: part/serializers.py:1006
 msgid "Filename of an existing part image"
 msgstr "Bestandsnaam van een bestaande onderdeel afbeelding"
 
-#: part/serializers.py:1074
+#: part/serializers.py:1023
 msgid "Image file does not exist"
 msgstr "Afbeeldingsbestand bestaat niet"
 
-#: part/serializers.py:1278
+#: part/serializers.py:1227
 msgid "Limit stocktake report to a particular part, and any variant parts"
 msgstr "Limiteer de voorraadrapportage tot een bepaald onderdeel en eventuele variant onderdelen"
 
-#: part/serializers.py:1288
+#: part/serializers.py:1237
 msgid "Limit stocktake report to a particular part category, and any child categories"
 msgstr "Limiteer de voorraadrapportage tot een bepaalde deelcategorie en alle onderliggende categorieën"
 
-#: part/serializers.py:1298
+#: part/serializers.py:1247
 msgid "Limit stocktake report to a particular stock location, and any child locations"
 msgstr "Limiteer de voorraadrapportage tot een bepaalde voorraadlocatie en alle onderliggende locaties"
 
-#: part/serializers.py:1304
+#: part/serializers.py:1253
 msgid "Exclude External Stock"
 msgstr "Externe voorraad uitsluiten"
 
-#: part/serializers.py:1305
+#: part/serializers.py:1254
 msgid "Exclude stock items in external locations"
 msgstr "Voorraadartikelen op externe locaties uitsluiten"
 
-#: part/serializers.py:1310
+#: part/serializers.py:1259
 msgid "Generate Report"
 msgstr "Rapport genereren"
 
-#: part/serializers.py:1311
+#: part/serializers.py:1260
 msgid "Generate report file containing calculated stocktake data"
 msgstr "Genereer een bestand met berekende voorraad namen gegevens"
 
-#: part/serializers.py:1316
+#: part/serializers.py:1265
 msgid "Update Parts"
 msgstr "Onderdelen bijwerken"
 
-#: part/serializers.py:1317
+#: part/serializers.py:1266
 msgid "Update specified parts with calculated stocktake data"
 msgstr "Bijwerken van de opgegeven onderdelen met berekende voorraad gegevens"
 
-#: part/serializers.py:1325
+#: part/serializers.py:1274
 msgid "Stocktake functionality is not enabled"
 msgstr "Voorraadcontrole functionaliteit is niet ingeschakeld"
 
-#: part/serializers.py:1330
+#: part/serializers.py:1279
 msgid "Background worker check failed"
 msgstr "Achtergrondwerker check is gefaald"
 
-#: part/serializers.py:1431
+#: part/serializers.py:1380
 msgid "Minimum Price"
 msgstr "Minimale prijs"
 
-#: part/serializers.py:1432
+#: part/serializers.py:1381
 msgid "Override calculated value for minimum price"
 msgstr "Overschrijf berekende waarde voor minimale prijs"
 
-#: part/serializers.py:1439
+#: part/serializers.py:1388
 msgid "Minimum price currency"
 msgstr "Minimale prijs valuta"
 
-#: part/serializers.py:1446
+#: part/serializers.py:1395
 msgid "Maximum Price"
 msgstr "Maximale prijs"
 
-#: part/serializers.py:1447
+#: part/serializers.py:1396
 msgid "Override calculated value for maximum price"
 msgstr "Overschrijf de berekende waarde voor de maximale prijs"
 
-#: part/serializers.py:1454
+#: part/serializers.py:1403
 msgid "Maximum price currency"
 msgstr "Maximale prijs valuta"
 
-#: part/serializers.py:1483
+#: part/serializers.py:1432
 msgid "Update"
 msgstr "Bijwerken"
 
-#: part/serializers.py:1484
+#: part/serializers.py:1433
 msgid "Update pricing for this part"
 msgstr "Prijzen voor dit onderdeel bijwerken"
 
-#: part/serializers.py:1507
+#: part/serializers.py:1456
 #, python-brace-format
 msgid "Could not convert from provided currencies to {default_currency}"
 msgstr "Kan niet converteren van de verstrekte valuta naar {default_currency}"
 
-#: part/serializers.py:1514
+#: part/serializers.py:1463
 msgid "Minimum price must not be greater than maximum price"
 msgstr "Minimumprijs mag niet hoger zijn dan de maximale prijs"
 
-#: part/serializers.py:1517
+#: part/serializers.py:1466
 msgid "Maximum price must not be less than minimum price"
 msgstr "Maximale prijs mag niet lager zijn dan de minimale prijs"
 
-#: part/serializers.py:1668
+#: part/serializers.py:1617
 msgid "Select the parent assembly"
 msgstr "Selecteer de bovenliggende assemblage"
 
-#: part/serializers.py:1682
+#: part/serializers.py:1631
 msgid "Select the component part"
 msgstr "Selecteer het onderdeel"
 
-#: part/serializers.py:1697
+#: part/serializers.py:1646
 msgid "Can Build"
 msgstr "Kan bouwen"
 
-#: part/serializers.py:1921
+#: part/serializers.py:1870
 msgid "Select part to copy BOM from"
 msgstr "Selecteer onderdeel om BOM van te kopiëren"
 
-#: part/serializers.py:1929
+#: part/serializers.py:1878
 msgid "Remove Existing Data"
 msgstr "Bestaande gegevens verwijderen"
 
-#: part/serializers.py:1930
+#: part/serializers.py:1879
 msgid "Remove existing BOM items before copying"
 msgstr "Verwijder bestaande BOM items voor het kopiëren"
 
-#: part/serializers.py:1935
+#: part/serializers.py:1884
 msgid "Include Inherited"
 msgstr "Inclusief overgenomen"
 
-#: part/serializers.py:1936
+#: part/serializers.py:1885
 msgid "Include BOM items which are inherited from templated parts"
 msgstr "Inclusief stuklijst BOM items die worden overgenomen van getemplated onderdelen"
 
-#: part/serializers.py:1941
+#: part/serializers.py:1890
 msgid "Skip Invalid Rows"
 msgstr "Ongeldige regels overslaan"
 
-#: part/serializers.py:1942
+#: part/serializers.py:1891
 msgid "Enable this option to skip invalid rows"
 msgstr "Schakel deze optie in om ongeldige rijen over te slaan"
 
-#: part/serializers.py:1947
+#: part/serializers.py:1896
 msgid "Copy Substitute Parts"
 msgstr "Verwijder vervangend deel"
 
-#: part/serializers.py:1948
+#: part/serializers.py:1897
 msgid "Copy substitute parts when duplicate BOM items"
 msgstr "Kopieer vervangende onderdelen bij dubbele stuklijst BOM items"
 
@@ -6446,7 +6457,7 @@ msgstr "Fout bij het renderen label naar PDF"
 msgid "Error rendering label to HTML"
 msgstr "Fout bij het renderen van label naar HTML"
 
-#: plugin/base/label/mixins.py:149
+#: plugin/base/label/mixins.py:145
 msgid "No items provided to print"
 msgstr "Geen producten aangeboden om af te drukken"
 
@@ -6480,7 +6491,7 @@ msgstr "Feature opties"
 
 #: plugin/base/ui/serializers.py:61
 msgid "Feature Context"
-msgstr ""
+msgstr "Feature context"
 
 #: plugin/base/ui/serializers.py:64
 msgid "Feature Source (javascript)"
@@ -6497,7 +6508,7 @@ msgstr "Biedt ondersteuning voor barcodes"
 #: plugin/builtin/barcodes/inventree_barcode.py:30
 #: plugin/builtin/integration/core_notifications.py:33
 #: plugin/builtin/integration/currency_exchange.py:21
-#: plugin/builtin/labels/inventree_label.py:22
+#: plugin/builtin/labels/inventree_label.py:26
 #: plugin/builtin/labels/inventree_machine.py:64
 #: plugin/builtin/labels/label_sheet.py:63
 #: plugin/builtin/suppliers/digikey.py:19 plugin/builtin/suppliers/lcsc.py:21
@@ -6575,20 +6586,20 @@ msgstr "InvenTree valuta wisselkoers"
 msgid "Default currency exchange integration"
 msgstr "Standaard munteenheden omwisselen integratie"
 
-#: plugin/builtin/labels/inventree_label.py:19
+#: plugin/builtin/labels/inventree_label.py:23
 msgid "InvenTree PDF label printer"
 msgstr "InvenTree PDF label printer"
 
-#: plugin/builtin/labels/inventree_label.py:20
+#: plugin/builtin/labels/inventree_label.py:24
 msgid "Provides native support for printing PDF labels"
 msgstr "Biedt ondersteuning voor het drukken van PDF labels"
 
-#: plugin/builtin/labels/inventree_label.py:28
+#: plugin/builtin/labels/inventree_label.py:32
 #: plugin/builtin/labels/label_sheet.py:69
 msgid "Debug mode"
 msgstr "Foutopsporing modus"
 
-#: plugin/builtin/labels/inventree_label.py:29
+#: plugin/builtin/labels/inventree_label.py:33
 #: plugin/builtin/labels/label_sheet.py:70
 msgid "Enable debug mode - returns raw HTML instead of PDF"
 msgstr "Schakel debug modus in - retourneert ruwe HTML in plaats van PDF"
@@ -6603,7 +6614,7 @@ msgstr "Biedt ondersteuning voor het printen met een machine"
 
 #: plugin/builtin/labels/inventree_machine.py:164
 msgid "last used"
-msgstr "Laatst gebruikt"
+msgstr "laatst gebruikt"
 
 #: plugin/builtin/labels/inventree_machine.py:181
 msgid "Options"
@@ -6629,7 +6640,7 @@ msgstr "Rand"
 msgid "Print a border around each label"
 msgstr "Print een rand rond elk label"
 
-#: plugin/builtin/labels/label_sheet.py:47 report/models.py:338
+#: plugin/builtin/labels/label_sheet.py:47 report/models.py:312
 msgid "Landscape"
 msgstr "Liggend"
 
@@ -6699,7 +6710,7 @@ msgstr "Biedt ondersteuning voor het scannen van TME barcodes  "
 
 #: plugin/builtin/suppliers/tme.py:27
 msgid "The Supplier which acts as 'TME'"
-msgstr "De leverancier die fungeert als \"TME”"
+msgstr "De leverancier die als \"TME” optreedt "
 
 #: plugin/installer.py:229 plugin/installer.py:307
 msgid "Only staff users can administer plugins"
@@ -6794,7 +6805,7 @@ msgstr "Ingebouwde plug-in"
 msgid "Package Plugin"
 msgstr "Pakket plug-in"
 
-#: plugin/models.py:262 report/models.py:718
+#: plugin/models.py:262 report/models.py:689
 msgid "Plugin"
 msgstr "Plug-in"
 
@@ -6823,11 +6834,11 @@ msgstr "Plug-in vereist op de hoogste versie {v}"
 
 #: plugin/samples/integration/sample.py:52
 msgid "Enable PO"
-msgstr ""
+msgstr "PO inschakelen"
 
 #: plugin/samples/integration/sample.py:53
 msgid "Enable PO functionality in InvenTree interface"
-msgstr ""
+msgstr "PO functionaliteit inschakelen in de InvenTree interface"
 
 #: plugin/samples/integration/sample.py:58
 msgid "API Key"
@@ -7007,13 +7018,13 @@ msgstr "Deze plug-in activeren"
 
 #: plugin/serializers.py:249
 msgid "Delete configuration"
-msgstr "Configuratie verwijderen?"
+msgstr "Configuratie verwijderen"
 
 #: plugin/serializers.py:250
 msgid "Delete the plugin configuration from the database"
 msgstr "Verwijder de plug-in configuratie uit de database"
 
-#: report/api.py:46 report/models.py:682 report/serializers.py:99
+#: report/api.py:46 report/models.py:653 report/serializers.py:99
 #: report/serializers.py:149
 msgid "Items"
 msgstr "Items"
@@ -7054,154 +7065,154 @@ msgstr "Juridisch"
 msgid "Letter"
 msgstr "Brief"
 
-#: report/models.py:141
+#: report/models.py:114
 msgid "Template file with this name already exists"
 msgstr "Sjabloonbestand met deze naam bestaat al"
 
-#: report/models.py:173
+#: report/models.py:146
 msgid "Template name"
 msgstr "Template naam"
 
-#: report/models.py:179
+#: report/models.py:152
 msgid "Template description"
 msgstr "Template beschrijving"
 
-#: report/models.py:185
+#: report/models.py:158
 msgid "Revision number (auto-increments)"
 msgstr "Revisie nummer (auto verhogen)"
 
-#: report/models.py:191
+#: report/models.py:164
 msgid "Attach to Model on Print"
 msgstr "Bevestig aan het model bij afdrukken"
 
-#: report/models.py:193
+#: report/models.py:166
 msgid "Save report output as an attachment against linked model instance when printing"
 msgstr "Sla rapport output op als bijlage ten opzichte van gekoppelde model instantie bij afdrukken"
 
-#: report/models.py:233
+#: report/models.py:207
 msgid "Filename Pattern"
 msgstr "Bestandsnaam Patroon"
 
-#: report/models.py:234
+#: report/models.py:208
 msgid "Pattern for generating filenames"
 msgstr "Patroon voor het genereren van bestandsnamen"
 
-#: report/models.py:239
+#: report/models.py:213
 msgid "Template is enabled"
 msgstr "Template is ingeschakeld"
 
-#: report/models.py:245
+#: report/models.py:219
 msgid "Target model type for template"
 msgstr "Doel type model voor sjabloon"
 
-#: report/models.py:265
+#: report/models.py:239
 msgid "Filters"
 msgstr "Filters"
 
-#: report/models.py:266
+#: report/models.py:240
 msgid "Template query filters (comma-separated list of key=value pairs)"
-msgstr "Sjabloon zoekfilters (door komma's gescheiden lijst van sleutel=waarde paren"
+msgstr "Sjabloon zoekfilters (door komma's gescheiden lijst van sleutel=waarde paren)"
 
-#: report/models.py:325 report/models.py:530
+#: report/models.py:299 report/models.py:504
 msgid "Template file"
 msgstr "Sjabloon bestand"
 
-#: report/models.py:333
+#: report/models.py:307
 msgid "Page size for PDF reports"
 msgstr "Standaard paginagrootte voor PDF rapport"
 
-#: report/models.py:339
+#: report/models.py:313
 msgid "Render report in landscape orientation"
 msgstr "Rapportage weergeven in liggende stand"
 
-#: report/models.py:457
+#: report/models.py:426
 #, python-brace-format
 msgid "Report generated from template {self.name}"
 msgstr "Rapport gegenereerd door template {self.name}"
 
-#: report/models.py:482
+#: report/models.py:451
 msgid "Error generating report"
 msgstr "Fout bij genereren rapport"
 
-#: report/models.py:536
+#: report/models.py:510
 msgid "Width [mm]"
 msgstr "Breedte [mm]"
 
-#: report/models.py:537
+#: report/models.py:511
 msgid "Label width, specified in mm"
 msgstr "Label breedte, gespecificeerd in mm"
 
-#: report/models.py:543
+#: report/models.py:517
 msgid "Height [mm]"
 msgstr "Hoogte [mm]"
 
-#: report/models.py:544
+#: report/models.py:518
 msgid "Label height, specified in mm"
 msgstr "Label hoogte, gespecificeerd in mm"
 
-#: report/models.py:652
+#: report/models.py:623
 msgid "Error printing labels"
 msgstr "Fout afdrukken van labels"
 
-#: report/models.py:682
+#: report/models.py:653
 msgid "Number of items to process"
 msgstr "Aantal items om te verwerken"
 
-#: report/models.py:688
+#: report/models.py:659
 msgid "Report generation is complete"
 msgstr "Rapport genereren is voltooid"
 
-#: report/models.py:692
+#: report/models.py:663
 msgid "Progress"
 msgstr "Voortgang"
 
-#: report/models.py:692
+#: report/models.py:663
 msgid "Report generation progress"
 msgstr "Rapport generatie vooruitgang"
 
-#: report/models.py:700
+#: report/models.py:671
 msgid "Report Template"
 msgstr "Rapporteer sjabloon"
 
-#: report/models.py:707 report/models.py:730
+#: report/models.py:678 report/models.py:701
 msgid "Output File"
 msgstr "Uitvoer bestand"
 
-#: report/models.py:708 report/models.py:731
+#: report/models.py:679 report/models.py:702
 msgid "Generated output file"
 msgstr "Gegenereerd uitvoerbestand"
 
-#: report/models.py:719
+#: report/models.py:690
 msgid "Label output plugin"
 msgstr "Label uitvoer plug-in"
 
-#: report/models.py:723
+#: report/models.py:694
 msgid "Label Template"
 msgstr "Label sjabloon"
 
-#: report/models.py:746
+#: report/models.py:717
 msgid "Snippet"
-msgstr ""
+msgstr "Tekstfragment"
 
-#: report/models.py:747
+#: report/models.py:718
 msgid "Report snippet file"
 msgstr "Rapporteer snippet bestand"
 
-#: report/models.py:754
+#: report/models.py:725
 msgid "Snippet file description"
-msgstr ""
+msgstr "Snippet bestandsbeschrijving"
 
-#: report/models.py:772
+#: report/models.py:743
 msgid "Asset"
-msgstr ""
+msgstr "Asset"
 
-#: report/models.py:773
+#: report/models.py:744
 msgid "Report asset file"
 msgstr "Rapporteer asset bestand"
 
-#: report/models.py:780
+#: report/models.py:751
 msgid "Asset file description"
-msgstr ""
+msgstr "Beschrijving asset bestand"
 
 #: report/serializers.py:92
 msgid "Select report template"
@@ -7337,7 +7348,7 @@ msgstr "Serienummer"
 
 #: report/templatetags/report.py:144
 msgid "Asset file does not exist"
-msgstr ""
+msgstr "Asset bestand bestaat niet"
 
 #: report/templatetags/report.py:201 report/templatetags/report.py:277
 msgid "Image file not found"
@@ -7371,103 +7382,103 @@ msgstr "Bovenliggende locatie"
 msgid "Filter by parent location"
 msgstr "Filter op bovenliggende locatie"
 
-#: stock/api.py:551
+#: stock/api.py:553
 msgid "Part name (case insensitive)"
-msgstr ""
+msgstr "Naam van onderdeel (hoofdletter ongevoelig)"
 
-#: stock/api.py:557
+#: stock/api.py:559
 msgid "Part name contains (case insensitive)"
 msgstr "Naam van onderdeel bevat (hoofdletter ongevoelig)"
 
-#: stock/api.py:563
+#: stock/api.py:565
 msgid "Part name (regex)"
 msgstr "Naam onderdeel (regex)"
 
-#: stock/api.py:568
+#: stock/api.py:570
 msgid "Part IPN (case insensitive)"
 msgstr "Deel IPN (hoofdletter ongevoelig)"
 
-#: stock/api.py:574
+#: stock/api.py:576
 msgid "Part IPN contains (case insensitive)"
 msgstr "Onderdeel IPN bevat (hoofdletter ongevoelig)"
 
-#: stock/api.py:580
+#: stock/api.py:582
 msgid "Part IPN (regex)"
 msgstr "Deel IPN (regex)"
 
-#: stock/api.py:592
+#: stock/api.py:594
 msgid "Minimum stock"
 msgstr "Minimale voorraad"
 
-#: stock/api.py:596
+#: stock/api.py:598
 msgid "Maximum stock"
-msgstr "Maximale voorraad:"
+msgstr "Maximale voorraad"
 
-#: stock/api.py:599
+#: stock/api.py:601
 msgid "Status Code"
 msgstr "Status code"
 
-#: stock/api.py:639
+#: stock/api.py:641
 msgid "External Location"
 msgstr "Externe locatie"
 
-#: stock/api.py:738
+#: stock/api.py:740
 msgid "Consumed by Build Order"
 msgstr "Verbruikt door productieorder"
 
-#: stock/api.py:748
+#: stock/api.py:750
 msgid "Installed in other stock item"
 msgstr "Geïnstalleerd in een ander voorraadartikel"
 
-#: stock/api.py:837
+#: stock/api.py:839
 msgid "Part Tree"
 msgstr "Boomstructuur onderdeel"
 
-#: stock/api.py:859
+#: stock/api.py:861
 msgid "Updated before"
 msgstr "Eerder bijgewerkt"
 
-#: stock/api.py:863
+#: stock/api.py:865
 msgid "Updated after"
 msgstr "Bijgewerkt na"
 
-#: stock/api.py:867
+#: stock/api.py:869
 msgid "Stocktake Before"
 msgstr "Voorraadcontrole voor"
 
-#: stock/api.py:871
+#: stock/api.py:873
 msgid "Stocktake After"
 msgstr "Voorraadcontrole na"
 
-#: stock/api.py:876
+#: stock/api.py:878
 msgid "Expiry date before"
 msgstr "Vervaldatum voor"
 
-#: stock/api.py:880
+#: stock/api.py:882
 msgid "Expiry date after"
 msgstr "Vervaldatum na"
 
-#: stock/api.py:883 stock/serializers.py:664
+#: stock/api.py:885 stock/serializers.py:664
 msgid "Stale"
 msgstr "Verouderd"
 
-#: stock/api.py:984
+#: stock/api.py:986
 msgid "Quantity is required"
 msgstr "Hoeveelheid is vereist"
 
-#: stock/api.py:989
+#: stock/api.py:991
 msgid "Valid part must be supplied"
 msgstr "Geldig onderdeel moet worden opgegeven"
 
-#: stock/api.py:1016
+#: stock/api.py:1018
 msgid "The given supplier part does not exist"
 msgstr "Het opgegeven leveranciers onderdeel bestaat niet"
 
-#: stock/api.py:1026
+#: stock/api.py:1028
 msgid "The supplier part has a pack size defined, but flag use_pack_size not set"
 msgstr "Het leveranciersdeel heeft een pakketgrootte gedefinieerd, maar vlag use_pack_size niet ingesteld"
 
-#: stock/api.py:1053
+#: stock/api.py:1055
 msgid "Serial numbers cannot be supplied for a non-trackable part"
 msgstr "Serienummers kunnen niet worden meegeleverd voor een niet traceerbaar onderdeel"
 
@@ -7727,7 +7738,7 @@ msgstr "Item notities"
 
 #: stock/models.py:2670
 msgid "Stock Item Test Result"
-msgstr "Resultaat voorraad test resultaten "
+msgstr "Resultaat voorraad test resultaten"
 
 #: stock/models.py:2701
 msgid "Value must be provided for this test"
@@ -8423,7 +8434,7 @@ msgstr "Thema"
 
 #: users/models.py:955
 msgid "Settings for the web UI as JSON - do not edit manually!"
-msgstr "Instellingen voor de webinterface als JSON - niet handmatig bewerken!"
+msgstr "Instellingen voor webinterface als JSON - niet handmatig bewerken!"
 
 #: users/models.py:960
 msgid "Widgets"
@@ -8455,7 +8466,7 @@ msgstr "Gebruiker status bericht"
 
 #: users/models.py:991
 msgid "User location information"
-msgstr "Gebruikers locatie informatie"
+msgstr "Informatie over locatie gebruiker"
 
 #: users/models.py:996
 msgid "User is actively using the system"
