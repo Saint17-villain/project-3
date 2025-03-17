@@ -2,8 +2,8 @@ import { t } from '@lingui/macro';
 import { Accordion, Stack } from '@mantine/core';
 import { useMemo } from 'react';
 
-import { StylishText } from '../../../../components/items/StylishText';
-import { ApiEndpoints } from '../../../../enums/ApiEndpoints';
+import { StylishText } from '@lib/components';
+import { ApiEndpoints } from '@lib/core';
 import { useTable } from '../../../../hooks/UseTable';
 import { apiUrl } from '../../../../states/ApiState';
 import { BooleanColumn } from '../../../../tables/ColumnRenderers';

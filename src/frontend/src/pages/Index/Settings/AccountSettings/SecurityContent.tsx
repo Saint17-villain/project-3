@@ -1,3 +1,5 @@
+import { StylishText } from '@lib/components';
+import { ApiEndpoints } from '@lib/core';
 import { Trans, t } from '@lingui/macro';
 import {
   Accordion,
@@ -30,8 +32,6 @@ import {
 import { useQuery } from '@tanstack/react-query';
 import { useCallback, useMemo, useState } from 'react';
 import { api } from '../../../../App';
-import { StylishText } from '../../../../components/items/StylishText';
-import { ApiEndpoints } from '../../../../enums/ApiEndpoints';
 import { ProviderLogin, authApi } from '../../../../functions/auth';
 import { showApiErrorMessage } from '../../../../functions/notifications';
 import { useTable } from '../../../../hooks/UseTable';

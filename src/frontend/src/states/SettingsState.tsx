@@ -3,9 +3,9 @@
  */
 import { create, createStore } from 'zustand';
 
+import { ApiEndpoints } from '@lib/core';
+import { isTrue } from '@lib/functions/conversion';
 import { api } from '../App';
-import { ApiEndpoints } from '../enums/ApiEndpoints';
-import { isTrue } from '../functions/conversion';
 import { type PathParams, apiUrl } from './ApiState';
 import { useUserState } from './UserState';
 import type { Setting, SettingsLookup } from './states';

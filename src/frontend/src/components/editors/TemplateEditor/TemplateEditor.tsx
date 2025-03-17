@@ -24,15 +24,15 @@ import Split from '@uiw/react-split';
 import type React from 'react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
+import type { TablerIconType } from '@lib/components';
+import { Boundary } from '@lib/components';
+import { ModelType } from '@lib/core';
+import { ModelInformationDict } from '@lib/core';
 import { api } from '../../../App';
-import { ModelType } from '../../../enums/ModelType';
-import type { TablerIconType } from '../../../functions/icons';
 import { apiUrl } from '../../../states/ApiState';
 import type { TemplateI } from '../../../tables/settings/TemplateTable';
-import { Boundary } from '../../Boundary';
 import { SplitButton } from '../../buttons/SplitButton';
 import { StandaloneField } from '../../forms/StandaloneField';
-import { ModelInformationDict } from '../../render/ModelType';
 
 type EditorProps = {
   template: TemplateI;

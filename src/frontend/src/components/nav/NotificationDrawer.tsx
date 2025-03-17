@@ -18,17 +18,17 @@ import { useQuery } from '@tanstack/react-query';
 import { useCallback, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 
+import { Boundary } from '@lib/components';
+import { StylishText } from '@lib/components';
+import { ApiEndpoints } from '@lib/core';
+import type { ModelType } from '@lib/core';
+import { ModelInformationDict } from '@lib/core';
 import { api } from '../../App';
-import { ApiEndpoints } from '../../enums/ApiEndpoints';
-import type { ModelType } from '../../enums/ModelType';
 import { navigateToLink } from '../../functions/navigation';
 import { getDetailUrl } from '../../functions/urls';
 import { base_url } from '../../main';
 import { apiUrl } from '../../states/ApiState';
 import { useUserState } from '../../states/UserState';
-import { Boundary } from '../Boundary';
-import { StylishText } from '../items/StylishText';
-import { ModelInformationDict } from '../render/ModelType';
 
 /**
  * Render a single notification entry in the drawer

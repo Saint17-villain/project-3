@@ -3,10 +3,11 @@ import { Alert, Anchor, Group, Skeleton, Space, Text } from '@mantine/core';
 import { useQuery } from '@tanstack/react-query';
 import { type ReactNode, useCallback } from 'react';
 
-import { useApi } from '../../contexts/ApiContext';
-import { ModelType } from '../../enums/ModelType';
+import { useApi } from '@lib/contexts/ApiContext';
+import { ModelType } from '@lib/core';
+import { ModelInformationDict } from '@lib/core';
+import { shortenString } from '@lib/functions';
 import { navigateToLink } from '../../functions/navigation';
-import { shortenString } from '../../functions/tables';
 import { apiUrl } from '../../states/ApiState';
 import { Thumbnail } from '../images/Thumbnail';
 import { RenderBuildItem, RenderBuildLine, RenderBuildOrder } from './Build';
@@ -24,7 +25,6 @@ import {
   RenderProjectCode,
   RenderSelectionList
 } from './Generic';
-import { ModelInformationDict } from './ModelType';
 import {
   RenderPurchaseOrder,
   RenderReturnOrder,

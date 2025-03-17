@@ -11,14 +11,14 @@ import {
 import { IconEdit } from '@tabler/icons-react';
 import { useEffect, useMemo, useState } from 'react';
 
+import { Boundary } from '@lib/components';
+import { ModelType } from '@lib/core';
+import { ModelInformationDict } from '@lib/core';
 import { api } from '../../App';
-import { ModelType } from '../../enums/ModelType';
 import { apiUrl } from '../../states/ApiState';
 import type { Setting } from '../../states/states';
 import { vars } from '../../theme';
-import { Boundary } from '../Boundary';
 import { RenderInstance } from '../render/Instance';
-import { ModelInformationDict } from '../render/ModelType';
 
 /**
  * Render a single setting value

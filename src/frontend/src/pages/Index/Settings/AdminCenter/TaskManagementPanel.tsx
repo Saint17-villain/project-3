@@ -2,9 +2,9 @@ import { t } from '@lingui/macro';
 import { Accordion, Alert, Divider, Stack, Text } from '@mantine/core';
 import { lazy } from 'react';
 
-import { StylishText } from '../../../../components/items/StylishText';
+import { StylishText } from '@lib/components';
+import { ApiEndpoints } from '@lib/core';
 import { FactCollection } from '../../../../components/settings/FactCollection';
-import { ApiEndpoints } from '../../../../enums/ApiEndpoints';
 import { Loadable } from '../../../../functions/loading';
 import { useInstance } from '../../../../hooks/UseInstance';
 import FailedTasksTable from '../../../../tables/settings/FailedTasksTable';

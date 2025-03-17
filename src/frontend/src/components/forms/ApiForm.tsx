@@ -23,9 +23,10 @@ import {
 } from 'react-hook-form';
 import { useNavigate } from 'react-router-dom';
 
-import { useApi } from '../../contexts/ApiContext';
-import type { ApiEndpoints } from '../../enums/ApiEndpoints';
-import type { ModelType } from '../../enums/ModelType';
+import { Boundary } from '@lib/components';
+import { useApi } from '@lib/contexts/ApiContext';
+import type { ApiEndpoints } from '@lib/core';
+import type { ModelType } from '@lib/core';
 import {
   type NestedDict,
   constructField,
@@ -40,7 +41,6 @@ import {
 import { getDetailUrl } from '../../functions/urls';
 import type { TableState } from '../../hooks/UseTable';
 import type { PathParams } from '../../states/ApiState';
-import { Boundary } from '../Boundary';
 import {
   ApiFormField,
   type ApiFormFieldSet,

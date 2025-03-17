@@ -1,9 +1,9 @@
 import { Trans, t } from '@lingui/macro';
 import { openContextModal } from '@mantine/modals';
 
+import { StylishText } from '@lib/components';
+import { UserRoles } from '@lib/core';
 import type { MenuLinkItem } from '../components/items/MenuLinks';
-import { StylishText } from '../components/items/StylishText';
-import { UserRoles } from '../enums/Roles';
 import type { SettingsStateProps } from '../states/SettingsState';
 import type { UserStateProps } from '../states/UserState';
 

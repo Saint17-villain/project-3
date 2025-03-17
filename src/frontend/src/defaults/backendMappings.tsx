@@ -1,4 +1,4 @@
-import { ModelType } from '../enums/ModelType';
+import { ModelType } from '@lib/core';
 
 /* Lookup tables for mapping backend responses to internal types */
 

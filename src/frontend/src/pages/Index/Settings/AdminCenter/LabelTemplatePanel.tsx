@@ -1,8 +1,8 @@
+import { StylishText } from '@lib/components';
+import { ApiEndpoints } from '@lib/core';
+import { ModelType } from '@lib/core';
 import { t } from '@lingui/macro';
 import { Accordion } from '@mantine/core';
-import { StylishText } from '../../../../components/items/StylishText';
-import { ApiEndpoints } from '../../../../enums/ApiEndpoints';
-import { ModelType } from '../../../../enums/ModelType';
 import {
   TemplateOutputTable,
   TemplateTable

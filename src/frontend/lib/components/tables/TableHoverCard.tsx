@@ -1,9 +1,8 @@
-import { t } from '@lingui/macro';
 import { Divider, Group, HoverCard, Stack, Text } from '@mantine/core';
 import { IconInfoCircle } from '@tabler/icons-react';
 import { type ReactNode, useMemo } from 'react';
 
-import { InvenTreeIcon, type InvenTreeIconType } from '../functions/icons';
+import { InvenTreeIcon, type InvenTreeIconType } from '../icons/icons';
 
 /*
  * A custom hovercard element for displaying extra information in a table cell.
@@ -68,24 +67,5 @@ export function TableHoverCard({
         </Stack>
       </HoverCard.Dropdown>
     </HoverCard>
-  );
-}
-
-/**
- * Custom hovercard for displaying projectcode detail in a table
- */
-export function ProjectCodeHoverCard({ projectCode }: { projectCode: any }) {
-  return projectCode ? (
-    <TableHoverCard
-      value={projectCode?.code}
-      title={t`Project Code`}
-      extra={
-        projectCode && (
-          <Text key='project-code'>{projectCode?.description}</Text>
-        )
-      }
-    />
-  ) : (
-    '-'
   );
 }

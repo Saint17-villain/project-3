@@ -1,3 +1,7 @@
+import { ProgressBar } from '@lib/components';
+import { useApi } from '@lib/contexts/ApiContext';
+import { ApiEndpoints } from '@lib/core';
+import type { ModelType } from '@lib/core';
 import { t } from '@lingui/macro';
 import { notifications, showNotification } from '@mantine/notifications';
 import {
@@ -9,9 +13,6 @@ import {
 import { useQuery } from '@tanstack/react-query';
 import { useEffect, useMemo, useState } from 'react';
 import { api } from '../../App';
-import { useApi } from '../../contexts/ApiContext';
-import { ApiEndpoints } from '../../enums/ApiEndpoints';
-import type { ModelType } from '../../enums/ModelType';
 import { extractAvailableFields } from '../../functions/forms';
 import { generateUrl } from '../../functions/urls';
 import { useCreateApiFormModal } from '../../hooks/UseForm';
@@ -22,7 +23,6 @@ import {
 } from '../../states/SettingsState';
 import type { ApiFormFieldSet } from '../forms/fields/ApiFormField';
 import { ActionDropdown } from '../items/ActionDropdown';
-import { ProgressBar } from '../items/ProgressBar';
 
 /**
  * Hook to track the progress of a printing operation

@@ -24,6 +24,8 @@ import type { UseQueryResult } from '@tanstack/react-query';
 import { DataTable } from 'mantine-datatable';
 import { type ReactNode, useCallback, useMemo } from 'react';
 
+import { InvenTreeIcon } from '@lib/components';
+import { ApiEndpoints } from '@lib/core';
 import { api } from '../../../App';
 import { tooltipFormatter } from '../../../components/charts/tooltipFormatter';
 import type { ApiFormFieldSet } from '../../../components/forms/fields/ApiFormField';
@@ -32,8 +34,6 @@ import {
   OptionsActionDropdown
 } from '../../../components/items/ActionDropdown';
 import { formatCurrency, formatDate } from '../../../defaults/formatters';
-import { ApiEndpoints } from '../../../enums/ApiEndpoints';
-import { InvenTreeIcon } from '../../../functions/icons';
 import { useEditApiFormModal } from '../../../hooks/UseForm';
 import { apiUrl } from '../../../states/ApiState';
 import { useGlobalSettingsState } from '../../../states/SettingsState';

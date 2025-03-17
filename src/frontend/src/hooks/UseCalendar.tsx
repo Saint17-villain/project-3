@@ -1,13 +1,13 @@
 import type FullCalendar from '@fullcalendar/react';
+import type { ApiEndpoints } from '@lib/core';
+import { type FilterSetState, useFilterSet } from '@lib/hooks/UseFilterSet';
 import type { DateValue } from '@mantine/dates';
 import { type UseQueryResult, useQuery } from '@tanstack/react-query';
 import dayjs from 'dayjs';
 import { useCallback, useMemo, useRef, useState } from 'react';
 import { api } from '../App';
-import type { ApiEndpoints } from '../enums/ApiEndpoints';
 import { showApiErrorMessage } from '../functions/notifications';
 import { apiUrl } from '../states/ApiState';
-import { type FilterSetState, useFilterSet } from './UseFilterSet';
 
 /*
  * Type definition for representing the state of a calendar:

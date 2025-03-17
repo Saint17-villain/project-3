@@ -16,20 +16,20 @@ import { getValueAtPath } from 'mantine-datatable';
 import { useCallback, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 
-import { useApi } from '../../contexts/ApiContext';
+import { CopyButton } from '@lib/components';
+import { InvenTreeIcon, type InvenTreeIconType } from '@lib/components';
+import { ProgressBar } from '@lib/components';
+import { StylishText } from '@lib/components';
+import { useApi } from '@lib/contexts/ApiContext';
+import { ApiEndpoints } from '@lib/core';
+import { ModelType } from '@lib/core';
+import { getModelInfo } from '@lib/core';
 import { formatDate } from '../../defaults/formatters';
-import { ApiEndpoints } from '../../enums/ApiEndpoints';
-import { ModelType } from '../../enums/ModelType';
-import { InvenTreeIcon, type InvenTreeIconType } from '../../functions/icons';
 import { navigateToLink } from '../../functions/navigation';
 import { getDetailUrl } from '../../functions/urls';
 import { apiUrl } from '../../states/ApiState';
 import { useGlobalSettingsState } from '../../states/SettingsState';
-import { CopyButton } from '../buttons/CopyButton';
 import { YesNoButton } from '../buttons/YesNoButton';
-import { ProgressBar } from '../items/ProgressBar';
-import { StylishText } from '../items/StylishText';
-import { getModelInfo } from '../render/ModelType';
 import { StatusRenderer } from '../render/StatusRenderer';
 
 export type DetailsField = {
