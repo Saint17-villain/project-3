@@ -1512,6 +1512,11 @@ class PurchaseOrderLineItem(OrderLineItem):
 
     Attributes:
         order: Reference to a PurchaseOrder object
+        part: Reference to a SupplierPart object
+        received: Number of items received
+        purchase_price: Unit purchase price for this line item
+        destination: Destination for received items
+        build_order: Link to a BuildOrder for this line item
     """
 
     class Meta:
@@ -1542,6 +1547,25 @@ class PurchaseOrderLineItem(OrderLineItem):
             # Supplier part *must* point to the same supplier!
             if self.part.supplier != self.order.supplier:
                 raise ValidationError({'part': _('Supplier part must match supplier')})
+
+        if self.build_order:
+            if not self.build_order.external:
+                raise ValidationError({
+                    'build_order': _('Build order must be marked as external')
+                })
+
+            if part := self.part.part:
+                if self.build_order.part != self.part.part:
+                    raise ValidationError({
+                        'build_order': _('Build order part must match line item part')
+                    })
+
+                if not part.assembly:
+                    raise ValidationError({
+                        'build_order': _(
+                            'Build orders can only be linked to assembly parts'
+                        )
+                    })
 
     def __str__(self):
         """Render a string representation of a PurchaseOrderLineItem instance."""
@@ -1599,6 +1623,16 @@ class PurchaseOrderLineItem(OrderLineItem):
     def price(self):
         """Return the 'purchase_price' field as 'price'."""
         return self.purchase_price
+
+    build_order = models.OneToOneField(
+        'build.Build',
+        on_delete=models.SET_NULL,
+        blank=True,
+        null=True,
+        verbose_name=_('Build Order'),
+        help_text=_('External Build Order for this line item'),
+        related_name='purchase_order_line',
+    )
 
     destination = TreeForeignKey(
         'stock.StockLocation',
